@@ -1,14 +1,16 @@
-# Intro
+# Pyramid 2 Brainstorm
+
+## Intro
 
 As we were discussing porting Pyramid to Python 3, it became clear that we might want to make some other changes at the same time. These changes would be enough to warrant a new major version, aka Pyramid 2. It might from some backward compatibility or make API changes.
 
 **Note: None of these ideas are set in stone.**  These are just some preliminary musings for discussion.
 
-# Python 3
+## Python 3
 
 Port to Python 3.2 and 2.7. May remain compatible with 2.6, but not older.
 
-# Paste
+## Paste
 
 The only parts of Paste we use are "paster create", "paster serve", and some utility objects that have been mostly shadowed in `pyramid`. (and ``paste.fileapp``.) Paste has a lot of cruft going back to 2005 and Cheetah, and many of its features have been spun off into separate packages which are now more up-to-date (WebOb, WebError, PasteOb). We're the de facto maintainers of Paste as Ian Bicking withdraws from package maintenance. The question is whether to continue patching Paste or to extract what we're using into new packages. (Paste will continue to be maintained for existing frameworks.)
 
@@ -20,9 +22,27 @@ Should these utilities be under one command-line script (paster)? We could call 
 
 loadwsgi, loadserver, loadapp, and BetterConfigParser need better names. loadapp and loadserver need to be more documented and less recursive. BetterConfigParser needs to handle "%(here)s" automatically and do everything else loadapp does, so that people don't have to reinvent this. On the other hand, a YAML format would obviate it, and I think it has a better substitution syntax? Configuration should be more automatic: not just with "paster serve" but with all commands that take a config file.
 
-## Marko's YAML config
+### Marrow
 
-This YAML config format is from Marco, a precursor to Pyramid. We wouldn't use it as-is but it gives a general idea.
+[[Marrow|http://pypi.python.org/pypi?%3Aaction=search&term=marrow&submit=search]] is a namespaced refactoring of Paste, WebOb, and other utilities:
+
+* marrow.blueprint (paster create) agnostic to underlying template lingua via alacarte, advanced interactive and command-line interrogation including secure password entry.
+* marrow.script (paste script) using Python's powerful introspection features.
+* marrow.wsgi.objects (WebOb) request/response/exceptions
+* marrow.util (a lot of stuff including 2.6->3.1 forward compatibility)
+* marrow.tags (12K page generations per second pure Python templating)
+* marrow.server.http (C10K capable fully HTTP/1.1 compliant server)
+* marrow.config (paste deploy) YAML-based configuration
+
+## YAML config format
+
+There is some interest in replacing the INI config format with YAML. YAML can express ints, bools, lists, dicts, and ordered dicts (YAML: !!odict, Python: collections.odict). INI requires external routines to convert these. YAML's nested dicts are more flexible than INI's rigid two-level structure. 
+
+The main advantage of INI is that sysadmins who don't know Python can maintain it without having to learn Python's quoting rules. The two-level structure is also more useful than a Python module of scalar assignments (one-level). But INI is not a multi-language standard although people assume it is. It has no universal spec saying which characters are allowed in section names and keys. Python's ConfigParser interface is horrible, although it got better in Python 3.2.
+
+### Marko's YAML config
+
+This YAML config format is from Marco, a precursor to Pyramid. Marko's development was halted but we could revive parts of it for a new tool.
 
     main:
      component: pipeline
@@ -60,14 +80,21 @@ generate forms or simple Q&A scripts from a preselected set of schemas
 that would spit out a configuration file. It'd need a good bit of work to give it feature parity with
 PasteDeploy/PasteScript though."
 
-# Templating
+
+## Templating
 
 Make Chameleon, Mako, and PasteDeploy optional. Pyramid itself doesn't need formal dependencies that are only used by some application templates. These can be provided by pyramid_template_chameleon and pyramid_template_mako packages. PasteDeploy is not required when instantiating a Pyramid app directly. Akhet is becoming the "Pylons-like" Pyramid framework, which means that Pyramid itself can pare down some batteries if it wishes.
 
-# Backward compatibility
+## Backward compatibility
 
 Delete code deprecated in Pyramid 1.0: `pyramid.configuration`.
 
-# Non-ideas
+## Non-ideas
 
 Suggestions to simplify Pyramid by removing major features like Traversal or ZCA (Interfaces) will not be considered. These features are fundamental to Pyramid's goals. The complexity of the manual will be dealt with by higher-level frameworks such as Akhet, Khufu, and (TurboGears successor: Orion?), which can have simpler manuals. The complexity of the code, you'll just have to get used to.
+
+## Reference links
+
+Mailing list threads:
+
+* [[http://groups.google.com/group/pylons-devel/browse_thread/thread/e3ae91e7cef0f0e4]]
