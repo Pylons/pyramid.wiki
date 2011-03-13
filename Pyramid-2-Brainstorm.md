@@ -34,6 +34,8 @@ loadwsgi, loadserver, loadapp, and BetterConfigParser need better names. loadapp
 * marrow.server.http (C10K capable fully HTTP/1.1 compliant server)
 * marrow.config (paste deploy) YAML-based configuration
 
+MO: My main concerns are, marrow.script is not argparse-compatible, and marrow.server.http is asynchronous. I don't think we want to make such a large leap from multithreaded to asynchronous in the default server.
+
 ## YAML config format
 
 There is some interest in replacing the INI config format with YAML. YAML can express ints, bools, lists, dicts, and ordered dicts (YAML: !!odict, Python: collections.odict). INI requires external routines to convert these. YAML's nested dicts are more flexible than INI's rigid two-level structure. 
