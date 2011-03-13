@@ -22,6 +22,8 @@ Should these utilities be under one command-line script (paster)? We could call 
 
 loadwsgi, loadserver, loadapp, and BetterConfigParser need better names. loadapp and loadserver need to be more documented and less recursive. BetterConfigParser needs to handle "%(here)s" automatically and do everything else loadapp does, so that people don't have to reinvent this. On the other hand, a YAML format would obviate it, and I think it has a better substitution syntax? Configuration should be more automatic: not just with "paster serve" but with all commands that take a config file.
 
+PasteDeploy and PasteScript are closely related and are rarely used apart; they're both needed for "create" and "serve". Meld them together.
+
 ### Marrow
 
 [[Marrow|http://pypi.python.org/pypi?%3Aaction=search&term=marrow&submit=search]] is a namespaced refactoring of Paste, WebOb, and other utilities:
