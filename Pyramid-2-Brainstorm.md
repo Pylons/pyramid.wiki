@@ -61,7 +61,11 @@ Work has been put into replacing PasteDeploy via [[Wiseguy|https://github.com/ws
 
 MO: My main concerns are, marrow.script is not argparse-compatible, and marrow.server.http is asynchronous. I don't think we want to make such a large leap from multithreaded to asynchronous in the default server.
 
+CM: I'm uncomfortable with the direction of these libs personally.  They seem to be more researchy than practical in lots of cases.
+
 ## YAML config format
+
+CM: "YAML config format" is not IMO a goal of any particular project, although it might be a side effect of replacing PasteDeploy (Wiseguy uses YAML currently).  If we don't replace PasteDeploy, I don't think there's any benefit to changing PasteDeploy itself to use YAML.
 
 There is some interest in replacing the INI config format with YAML. YAML can express ints, bools, lists, dicts, and ordered dicts (YAML: !!odict, Python: collections.odict). INI requires external routines to convert these. YAML's nested dicts are more flexible than INI's rigid two-level structure. 
 
