@@ -8,7 +8,7 @@ As we were discussing porting Pyramid to Python 3, it became clear that we might
 
 ## Python 3
 
-Port to Python 3.2 and 2.7. May remain compatible with 2.6, but not older.
+Port to Python 3.2 and 2.7. Should remain compatible with 2.5, but not older.
 
 ## Paste
 
