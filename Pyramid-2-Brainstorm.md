@@ -19,7 +19,6 @@ Port to Python 3.2. Should remain compatible with 2.5, but not older.  This requ
 * PasteDeploy (not ported, not sure if worth it to port, maybe replace; see also https://github.com/wsgicabal/wiseguy)
 * PasteScript (not ported, not sure if worth it to port, maybe replace; see also https://github.com/wsgicabal/wiseguy).
 * repoze.lru (not ported)
-* repoze.sphinx.autointerface (not ported)
 * translationstring (not ported)
 * venusian (not ported)
 * WebOb (not ported)
