@@ -8,7 +8,7 @@ As we were discussing porting Pyramid to Python 3, it became clear that we might
 
 ## Python 3
 
-Port to Python 3.2 and 2.7. Should remain compatible with 2.5, but not older.
+Port to Python 3.2. Should remain compatible with 2.5, but not older.  This requires porting (or replacing) any Pyramid dependencies that aren't already ported too.  Ideally, ports would not require a "translation" (via 2to3 or 3to2) but instead would use a single codebase that will run under 2 and 3 (perhaps with the help of the "six" library).
 
 ## Paste
 
