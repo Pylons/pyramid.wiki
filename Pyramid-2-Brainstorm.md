@@ -45,6 +45,8 @@ loadwsgi, loadserver, loadapp, and BetterConfigParser need better names. loadapp
 
 PasteDeploy and PasteScript are closely related and are rarely used apart; they're both needed for "create" and "serve". Meld them together.
 
+Work has been put into replacing PasteDeploy via [[Wiseguy|https://github.com/wsgicabal/wiseguy]].  This code is not precious but represents one possible strategy to be able to ditch PasteDeploy.
+
 ### Marrow
 
 [[Marrow|http://pypi.python.org/pypi?%3Aaction=search&term=marrow&submit=search]] is a namespaced refactoring of Paste, WebOb, and other utilities:
