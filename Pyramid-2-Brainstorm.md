@@ -10,6 +10,28 @@ As we were discussing porting Pyramid to Python 3, it became clear that we might
 
 Port to Python 3.2. Should remain compatible with 2.5, but not older.  This requires porting (or replacing) any Pyramid dependencies that aren't already ported too.  Ideally, ports would not require a "translation" (via 2to3 or 3to2) but instead would use a single codebase that will run under 2 and 3 (perhaps with the help of the "six" library).
 
+### Pyramid dependencies
+
+* Chameleon (already works under Py2.5 and Py3.2 afaik)
+* Mako (already works under Py2.4-Py3.2 afaik)
+* MarkupSafe (already works under Py2.4-Py3.2 afaik)
+* Paste (not ported, not sure if worth it to port, maybe replace)
+* PasteDeploy (not ported, not sure if worth it to port, maybe replace; see also https://github.com/wsgicabal/wiseguy)
+* PasteScript (not ported, not sure if worth it to port, maybe replace; see also https://github.com/wsgicabal/wiseguy).
+* repoze.lru (not ported)
+* repoze.sphinx.autointerface (not ported)
+* translationstring (not ported)
+* venusian (not ported)
+* WebOb (not ported)
+* WebTest (not ported)
+* zope.component (not yet ported; see http://permalink.gmane.org/gmane.comp.web.zope.devel/26373)
+* zope.configuration (not yet ported; see http://permalink.gmane.org/gmane.comp.web.zope.devel/26373)
+* zope.deprecation (unknown)
+* zope.event (reportedly ported, see http://permalink.gmane.org/gmane.comp.web.zope.devel/26373)
+* zope.i18nmessageid (unknown)
+* zope.interface (ported)
+* zope.schema (not yet ported; see http://permalink.gmane.org/gmane.comp.web.zope.devel/26373)
+
 ## Paste
 
 The only parts of Paste we use are "paster create", "paster serve", and some utility objects that have been mostly shadowed in `pyramid`. (and ``paste.fileapp``.) Paste has a lot of cruft going back to 2005 and Cheetah, and many of its features have been spun off into separate packages which are now more up-to-date (WebOb, WebError, PasteOb). We're the de facto maintainers of Paste as Ian Bicking withdraws from package maintenance. The question is whether to continue patching Paste or to extract what we're using into new packages. (Paste will continue to be maintained for existing frameworks.)
