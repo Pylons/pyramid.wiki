@@ -16,20 +16,20 @@ Port to Python 3.2. Should remain compatible with 2.5, but not older.  This requ
 * Mako (already works under Py2.4-Py3.2 afaik)
 * MarkupSafe (already works under Py2.4-Py3.2 afaik)
 * Paste (not ported, not sure if worth it to port, maybe replace)
-* PasteDeploy (not ported, not sure if worth it to port, maybe replace; see also https://github.com/wsgicabal/wiseguy)
-* PasteScript (not ported, not sure if worth it to port, maybe replace; see also https://github.com/wsgicabal/wiseguy).
+* PasteDeploy (not ported, not sure if worth it to port, maybe replace; see also [[https://github.com/wsgicabal/wiseguy]])
+* PasteScript (not ported, not sure if worth it to port, maybe replace; see also [[https://github.com/wsgicabal/wiseguy]]).
 * repoze.lru (not ported; in 3.2 there is an lru cache implementation that we can use instead)
 * translationstring (not ported)
 * venusian (not ported)
 * WebOb (not ported)
 * WebTest (not ported)
-* zope.component (not yet ported; see http://permalink.gmane.org/gmane.comp.web.zope.devel/26373)
-* zope.configuration (not yet ported; see http://permalink.gmane.org/gmane.comp.web.zope.devel/26373)
+* zope.component (not yet ported; see [[http://permalink.gmane.org/gmane.comp.web.zope.devel/26373]])
+* zope.configuration (not yet ported; see [[http://permalink.gmane.org/gmane.comp.web.zope.devel/26373]])
 * zope.deprecation (unknown)
-* zope.event (reportedly ported, see http://permalink.gmane.org/gmane.comp.web.zope.devel/26373)
+* zope.event (reportedly ported, see [[http://permalink.gmane.org/gmane.comp.web.zope.devel/26373]])
 * zope.i18nmessageid (unknown)
 * zope.interface (ported)
-* zope.schema (not yet ported; see http://permalink.gmane.org/gmane.comp.web.zope.devel/26373)
+* zope.schema (not yet ported; see [[http://permalink.gmane.org/gmane.comp.web.zope.devel/26373]])
 
 ## Paste
 
