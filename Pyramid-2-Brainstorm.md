@@ -2,7 +2,7 @@
 
 ## Intro
 
-As we were discussing porting Pyramid to Python 3, it became clear that we might want to make some other changes at the same time. These changes would be enough to warrant a new major version, aka Pyramid 2. It might create from some backward compatibility or make API changes.
+As we were discussing porting Pyramid to Python 3, it became clear that we might want to make some other changes at the same time. These changes would be enough to warrant a new major version, aka Pyramid 2. It might create some backward compatibility or make API changes.
 
 **Note: None of these ideas are set in stone.**  These are just some preliminary musings for discussion.
 
