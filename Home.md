@@ -1,6 +1,6 @@
 Welcome to the pyramid wiki!
 
-# Collaborative Pyramid projects
+# Collaborative projects
 
 [[Python 3 Porting]]: Porting Pyramid to Python 3
 
