@@ -1,5 +1,11 @@
 Welcome to the pyramid wiki!
 
-[[Python 3 Porting]] : Pyramid 2 Brainstorm
+# Collaborative Pyramid projects
 
-[[GSOC2011]] : Google Summer of Code 2011
+[[Python 3 Porting]]: Porting Pyramid to Python 3
+
+# Brainstorming
+
+.. topic 1
+
+.. topic 2
