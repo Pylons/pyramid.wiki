@@ -29,6 +29,7 @@ Work has been put into replacing PasteDeploy via [[Wiseguy|https://github.com/ws
 * marrow.tags (12K page generations per second pure Python templating)
 * marrow.server.http (C10K capable fully HTTP/1.1 compliant server)
 * marrow.config (paste deploy) YAML-based configuration
+* marrow.mailer (high-performance message delivery) a newer version of TurboMail with additional delivery transports (such as maildir)
 
 MO: My main concerns are, marrow.script is not argparse-compatible, and marrow.server.http is asynchronous. I don't think we want to make such a large leap from multithreaded to asynchronous in the default server.
 
@@ -40,7 +41,7 @@ GothAlice on argparse:
 
 GothAlice on marrow.server.http:
 
-> The underlying communication stack (marrow.server) is fundamentally async.  That particular fact has zero (and I mean it, zero) impact on writing WSGI applications that run under the HTTP/1.1 implementation.  The underlying stack also has full support for a worker thread pool (using Futures) and multi-processing.  Both of these details are handled for you by the web server; if you enable a thread pool, communication is still handled using async, but the WSGI application is executed in a thread.  This allows you to tune a deployment for your requirements.  Development or io-bound? Run a base server.  CPU-bound?  Run a threaded server.  Need to scale?  Add multi-processing to either of those.
+> The underlying communication stack (marrow.io/server) is fundamentally async.  That particular fact has zero (and I mean it, zero) impact on writing WSGI applications that run under the HTTP/1.1 implementation.  The underlying stack also has full support for a worker thread pool (using Futures) and multi-processing.  Both of these details are handled for you by the web server; if you enable a thread pool, communication is still handled using async, but the WSGI application is executed in a thread.  This allows you to tune a deployment for your requirements.  Development or io-bound? Run a base server.  CPU-bound?  Run a threaded server.  Need to scale?  Add multi-processing to either of those.
 
 GothAlice on build quality:
 
