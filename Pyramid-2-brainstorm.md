@@ -20,7 +20,7 @@ Work has been put into replacing PasteDeploy via [[Wiseguy|https://github.com/ws
 
 ## Marrow
 
-[[Marrow|http://pypi.python.org/pypi?%3Aaction=search&term=marrow&submit=search]] is a namespaced refactoring of Paste, WebOb, and other utilities:
+[[Marrow|https://github.com/marrow/]] is a namespaced refactoring of Paste, WebOb, and other utilities:
 
 * marrow.blueprint (paster create) agnostic to underlying template lingua via alacarte, advanced interactive and command-line interrogation including secure password entry.
 * marrow.script (paste script) using Python's powerful introspection features.
