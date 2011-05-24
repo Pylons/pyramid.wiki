@@ -34,6 +34,18 @@ MO: My main concerns are, marrow.script is not argparse-compatible, and marrow.s
 
 CM: I'm uncomfortable with the direction of these libs personally.  They seem to be more researchy than practical in lots of cases.
 
+GothAlice on argparse: 
+
+> Avoiding argparse is a feature, not a bug.  If you want argparse, what benefit does a scripting interface API give you?  Effectively none.  marrow.script is designed to allow you to write new callables (or use existing ones!) and have the command line interface Just Work.  Even more importantly, marrow.script *does not* provide a single central script to run; your scripts aren't magically part of another package.  Optparse/argparse/getopt are terribly non-Pythonic, even though argparse had the opportunity to fix things!
+
+GothAlice on marrow.server.http:
+
+> The underlying communication stack (marrow.server) is fundamentally async.  That particular fact has zero (and I mean it, zero) impact on writing WSGI applications that run under the HTTP/1.1 implementation.  The underlying stack also has full support for a worker thread pool (using Futures) and multi-processing.  Both of these details are handled for you by the web server; if you enable a thread pool, communication is still handled using async, but the WSGI application is executed in a thread.  This allows you to tune a deployment for your requirements.  Development or io-bound? Run a base server.  CPU-bound?  Run a threaded server.  Need to scale?  Add multi-processing to either of those.
+
+GothAlice on build quality:
+
+> Proper releases of marrow packages require 100% unit test coverage, documentation, and multiple working examples.  This takes the packages somewhat out of the realm of 'experimental' or plain 'research'.  I've also successfully integrated blueprints, scripting, and marrow.tags into production, commercial code and managed to get WebCore and Pyramid both running under the HTTP server (with a tiny adapter decorator for WSGI1).
+
 # YAML config format
 
 CM: "YAML config format" is not IMO a goal of any particular project, although it might be a side effect of replacing PasteDeploy (Wiseguy uses YAML currently).  If we don't replace PasteDeploy, I don't think there's any benefit to changing PasteDeploy itself to use YAML.
