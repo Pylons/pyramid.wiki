@@ -10,7 +10,7 @@ Port to Python 3.2. Should remain compatible with 2.5, but not older.  This requ
 * PasteScript (not ported, not sure if worth it to port, maybe replace; see also [[https://github.com/wsgicabal/wiseguy]] and [[Pyramid 2 Brainstorm]]).
 * repoze.lru (see https://github.com/jbohman/repoze.lru although might already be merged to trunk by time you read this)
 * translationstring (merged jayd3e's py3 branch to trunk)
-* venusian (not ported, jbohman ported and the trunk is py3 ready)
+* venusian (jbohman ported and the trunk is py3 ready)
 * WebOb (Joe Dallago is porting for GSOC 2011)
 * WebTest (not ported)
 * zope.component (jbohman factored out "zope.registry" and placed it in zope SVN; also see [[http://permalink.gmane.org/gmane.comp.web.zope.devel/26373]])
