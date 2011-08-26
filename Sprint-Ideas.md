@@ -1,0 +1,8 @@
+# Sprint Ideas
+
+- pretty up debugger toolbar
+- do a tutorial walk-thru and identify hard to follow parts and suggest fixes
+- do a screencast of the tutorial
+- some kind of interactive shell for pyramid kinda like http://try.redis-db.com/
+- demo site of the pyramid with some aspects
+- pycco style tutorial
