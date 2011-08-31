@@ -7,3 +7,5 @@
 - some kind of interactive shell for pyramid kinda like http://try.redis-db.com/
 - demo site of the pyramid with some aspects
 - pycco style tutorial
+- continue WebOb Py3K porting
+- reduce Pyramid core dependency set (marginalize paste, zope.configuration)
