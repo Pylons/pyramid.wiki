@@ -9,5 +9,5 @@
 - pycco style tutorial
 - continue WebOb Py3K porting
 - reduce Pyramid core dependency set (marginalize paste, zope.configuration)
-- refactor zilch for more flexible storage/result interface, more 'deployable-ready' with pyramid apps
+- refactor zilch (use debugtoolbar exc collecting instead of weberror), and more flexible storage/result interface, more 'deployable-ready' with pyramid apps
 - extensible pyramid dashboard app for apps needing an admin UI (error reporters, cache viewers, job runners, etc.)
