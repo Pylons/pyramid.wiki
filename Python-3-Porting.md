@@ -1,4 +1,4 @@
-Port to Python 3.2. Should remain compatible with 2.5, but not older.  This requires porting (or replacing) any Pyramid dependencies that aren't already ported too.  Ideally, ports would not require a "translation" (via 2to3 or 3to2) but instead would use a single codebase that will run under 2 and 3 (perhaps with the help of the "six" library).
+Port to Python 3.2. Should remain compatible with 2.5, but not older.  This requires porting (or replacing) any Pyramid dependencies that aren't already ported too.  Ideally, ports would not require a "translation" (via 2to3 or 3to2) but instead would use a single codebase that will run under 2 and 3 (perhaps with the help of the "six" library).  Related Zope package info: [[http://permalink.gmane.org/gmane.comp.web.zope.devel/26373]]
 
 # Unported Pyramid dependencies
 
@@ -15,10 +15,10 @@ Port to Python 3.2. Should remain compatible with 2.5, but not older.  This requ
 * Mako (already worked under Py2.4-Py3.2)
 * MarkupSafe (already worked under Py2.4-Py3.2)
 * translationstring (merged jayd3e's py3 branch to trunk, needs review)
-* venusian (jbohman ported and the trunk is py3 ready, 1.0a1 is py3-ready)
+* venusian (jbohman ported, released as 1.0a1)
 * zope.interface (ported as of 3.6.0+)
-* zope.event (ported as of 3.5.0, see [[http://permalink.gmane.org/gmane.comp.web.zope.devel/26373]])
-* repoze.lru (see https://github.com/jbohman/repoze.lru merged to trunk, awaiting release)
+* zope.event (ported as of 3.5.0)
+* repoze.lru (jbohman ported, released as 0.4)
 
 # Pyramid dependencies removed (and thus dont need to be ported)
 
