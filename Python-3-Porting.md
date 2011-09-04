@@ -17,7 +17,7 @@ Port to Python 3.2. Should remain compatible with 2.5, but not older.  This requ
 * translationstring (merged jayd3e's py3 branch to trunk, needs review)
 * venusian (jbohman ported, released as 1.0a1)
 * zope.interface (ported as of 3.6.0+)
-* zope.event (ported as of 3.5.0)
+* zope.event (ported as of 3.5.0, may be dropped out as dep when we use z.registry instead of z.component anyway)
 * repoze.lru (jbohman ported, released as 0.4)
 * zope.deprecation (awaiting merge and release, https://mail.zope.org/pipermail/zope-dev/2011-September/043428.html)
 
