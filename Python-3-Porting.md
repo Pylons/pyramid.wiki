@@ -22,7 +22,7 @@ Port to Python 3.2. Should remain compatible with 2.5, but not older.  This requ
 
 # Pyramid dependencies removed (and thus dont need to be ported)
 
-* zope.component (jbohman factored out "zope.registry" and placed it in zope SVN; also see [[http://permalink.gmane.org/gmane.comp.web.zope.devel/26373]])
+* zope.component (jbohman factored out "zope.registry" and placed it in zope SVN; also see [[https://mail.zope.org/pipermail/zope-dev/2011-August/043340.html]])
 * zope.configuration (removed core dependency on this in Pyramid 1.2a5+; still dep'ed on by pyramid_zcml)
 * zope.i18nmessageid (transitive dep of zope.configuration; removed z.config dep in Pyramid 1.2a5+)
 * zope.schema (transitive dep of zope.configuration; removed z.config dep in Pyramid 1.2a5+)
