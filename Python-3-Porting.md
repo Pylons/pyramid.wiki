@@ -5,7 +5,6 @@ Port to Python 3.2. Should remain compatible with 2.5, but not older.  This requ
 * Paste (not ported, not sure if worth it to port, maybe replace; see [[Pyramid 2 Brainstorm]])
 * PasteDeploy (not ported, not sure if worth it to port, maybe replace; see also [[https://github.com/wsgicabal/wiseguy]]; and [[Pyramid 2 Brainstorm]])
 * PasteScript (not ported, not sure if worth it to port, maybe replace; see also [[https://github.com/wsgicabal/wiseguy]] and [[Pyramid 2 Brainstorm]]).
-* zope.deprecation (unknown)
 * WebOb (Joe Dallago: GSOC 2011 project, work still remains)
 * WebTest (not ported, but new maintainer; maybe he'll port)
 
@@ -19,6 +18,7 @@ Port to Python 3.2. Should remain compatible with 2.5, but not older.  This requ
 * zope.interface (ported as of 3.6.0+)
 * zope.event (ported as of 3.5.0)
 * repoze.lru (jbohman ported, released as 0.4)
+* zope.deprecation (awaiting merge and release, https://mail.zope.org/pipermail/zope-dev/2011-September/043428.html)
 
 # Pyramid dependencies removed (and thus dont need to be ported)
 
