@@ -6,7 +6,8 @@ Port to Python 3.2. Should remain compatible with 2.5, but not older.  This requ
 * PasteDeploy (not ported, not sure if worth it to port, maybe replace; see also [[https://github.com/wsgicabal/wiseguy]]; and [[Pyramid 2 Brainstorm]])
 * PasteScript (not ported, not sure if worth it to port, maybe replace; see also [[https://github.com/wsgicabal/wiseguy]] and [[Pyramid 2 Brainstorm]]).
 * WebOb (Joe Dallago: GSOC 2011 project, work still remains)
-* WebTest (not ported, but new maintainer; maybe he'll port)
+* WebTest (not ported, but new maintainer; maybe he'll port; or we can replace..
+  it's only used in tests)
 
 # Already-ported Pyramid dependencies
 
