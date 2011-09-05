@@ -19,7 +19,7 @@ Port to Python 3.2. Should remain compatible with 2.5, but not older.  This requ
 * zope.interface (ported as of 3.6.0+)
 * zope.event (ported as of 3.5.0, may be dropped out as dep when we use z.registry instead of z.component anyway)
 * repoze.lru (jbohman ported, released as 0.4)
-* zope.deprecation (awaiting merge and release, https://mail.zope.org/pipermail/zope-dev/2011-September/043428.html)
+* zope.deprecation (chrism ported, released as 3.5.0)
 
 # Pyramid dependencies removed (and thus dont need to be ported)
 
