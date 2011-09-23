@@ -4,8 +4,6 @@ Port to Python 3.2. Should remain compatible with 2.5, but not older.  This requ
 
 * WebOb (Joe Dallago: GSOC 2011 project, Chris McDonough picked up porting work, docs and testing work still
   remains, but webob trunk at [[https://github.com/Pylons/webob]] has basic 3.2 support)
-* WebTest (not ported, but new maintainer; maybe he'll port; or we can replace..
-  it's only used in tests)
 
 # Dependencies that need replacing (won't port)
 
@@ -23,6 +21,7 @@ Port to Python 3.2. Should remain compatible with 2.5, but not older.  This requ
 * zope.interface (ported as of 3.6.0+)
 * repoze.lru (jbohman ported, released as 0.4)
 * zope.deprecation (chrism ported, released as 3.5.0)
+* WebTest (ported by gawel, released as 1.3.1)
 
 # Pyramid dependencies removed (and thus dont need to be ported)
 
