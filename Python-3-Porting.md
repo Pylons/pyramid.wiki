@@ -11,6 +11,13 @@ Port to Python 3.2. Should remain compatible with 2.5, but not older.  This requ
 * PasteDeploy (won't port, will replace; see also [[https://github.com/wsgicabal/wiseguy]]; and [[Pyramid 2 Brainstorm]])
 * PasteScript (won't port, will replace; see also [[https://github.com/wsgicabal/wiseguy]] and [[Pyramid 2 Brainstorm]]).
 
+# Pyramid scaffolding dependencies (required by Pyramid scaffolds, not core)
+
+* transaction (http://svn.zope.org/transaction/trunk/)
+* zope.sqlalchemy (http://svn.zope.org/zope.sqlalchemy/trunk/)
+* ZODB (http://svn.zope.org/ZODB/trunk/; likely won't be ported by us, too large, just maybe
+  keep an eye on other efforts)
+
 # Already-ported Pyramid dependencies
 
 * Chameleon (already worked under Py2.5 and Py3.2)
