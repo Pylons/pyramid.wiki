@@ -5,3 +5,5 @@ Welcome to the pyramid wiki!
 [[Python 3 Porting]]: Porting Pyramid to Python 3
 
 [[Pyramid 2 Brainstorm]]: Ideas for Pyramid 2
+
+[[Sprint Ideas]]: Ideas for pending conference sprints
