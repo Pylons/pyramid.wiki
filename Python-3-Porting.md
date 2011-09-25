@@ -1,14 +1,16 @@
 The Pyramid master nominally runs on Python 3.2 (as of September 25, 2011).  It does not require a "translation" (via 2to3 or 3to2) but instead uses a single codebase that run under 2 and 3.
 
-Currently neither scaffolding ("paster create") or paster commands like "paster pshell" or "paster pview" work.  Also, some scaffolding dependencies such as zope.sqlalchemy and the transaction package are not yet ported.  So it's not really "ready for prime time" yet.
+Currently neither scaffolding ("paster create") or paster commands like "paster pshell" or "paster pview" work.  Also, some scaffolding dependencies such as zope.sqlalchemy and the transaction package are not yet ported.  So it's not really ready for general public usage yet.  However, it can be used by the curious hacker.  Below are the details.
 
-# Dependencies that need replacing
+# Dependencies that still need replacing
 
 PasteScript has not been ported, nor have its dependencies.  We likely will need to replace PasteScript rather than port it, unless someone is brave enough to do it in the meantime.  Here's a list of the resulting packages that don't work that we will need to replace.
 
 * Paste (won't port, will replace; see [[Pyramid 2 Brainstorm]])
 * PasteDeploy (won't port, will replace; see also [[https://github.com/wsgicabal/wiseguy]]; and [[Pyramid 2 Brainstorm]])
 * PasteScript (won't port, will replace; see also [[https://github.com/wsgicabal/wiseguy]] and [[Pyramid 2 Brainstorm]]).
+
+The fact that these dependencies are missing makes it necessary to create a Pyramid app "by hand" (ala [[https://docs.pylonsproject.org/docs/pyramid_quick_tutorial.html]]) instead of using "paster create" to create a new project.
 
 # Unported Pyramid scaffolding dependencies (required by Pyramid scaffolds, not core)
 
@@ -19,6 +21,8 @@ PasteScript has not been ported, nor have its dependencies.  We likely will need
   [[https://mail.zope.org/pipermail/zodb-dev/2011-September/014363.html]])
 * pyramid_debugtoolbar
 * pyramid_exclog
+
+We'll be porting these things over time, but as of this writing, none are known to work on Python 3.2.
 
 # Already-ported Pyramid dependencies
 
