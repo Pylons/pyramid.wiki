@@ -20,7 +20,9 @@ if __name__ == '__main__':
     httpd.serve_forever()
 ```
 
-Below are the details.
+You'll need to install the WebOb master by hand into your virtualenv for this to work properly ([[https://github.com/Pylons/webob]] ).
+
+Below are more details.
 
 # Dependencies that still need replacing
 
