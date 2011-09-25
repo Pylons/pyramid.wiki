@@ -1,22 +1,22 @@
-Port to Python 3.2. Should remain compatible with 2.5, but not older.  This requires porting (or replacing) any Pyramid dependencies that aren't already ported too.  Ideally, ports would not require a "translation" (via 2to3 or 3to2) but instead would use a single codebase that will run under 2 and 3 (perhaps with the help of the "six" library).  Related Zope package info: [[http://permalink.gmane.org/gmane.comp.web.zope.devel/26373]]
+The Pyramid master nominally runs on Python 3.2 (as of September 25, 2011).  It does not require a "translation" (via 2to3 or 3to2) but instead uses a single codebase that run under 2 and 3.
 
-# Unported Pyramid dependencies
-
-* WebOb (Joe Dallago: GSOC 2011 project, Chris McDonough picked up porting work, docs and testing work still
-  remains, but webob trunk at [[https://github.com/Pylons/webob]] has basic 3.2 support)
+Currently neither scaffolding ("paster create") or paster commands like "paster pshell" or "paster pview" work.  Also, some scaffolding dependencies such as zope.sqlalchemy and the transaction package are not yet ported.
 
 # Dependencies that need replacing (won't port)
+
+PasteScript has not been ported, nor have its dependencies.  We likely will need to replace PasteScript rather than port it, unless someone is brave enough to do it in the meantime.  Here's a list of the resulting packages that don't work that we will need to replace.
 
 * Paste (won't port, will replace; see [[Pyramid 2 Brainstorm]])
 * PasteDeploy (won't port, will replace; see also [[https://github.com/wsgicabal/wiseguy]]; and [[Pyramid 2 Brainstorm]])
 * PasteScript (won't port, will replace; see also [[https://github.com/wsgicabal/wiseguy]] and [[Pyramid 2 Brainstorm]]).
 
-# Pyramid scaffolding dependencies (required by Pyramid scaffolds, not core)
+# Unported Pyramid scaffolding dependencies (required by Pyramid scaffolds, not core)
 
 * transaction (http://svn.zope.org/transaction/trunk/)
 * zope.sqlalchemy (http://svn.zope.org/zope.sqlalchemy/trunk/)
 * ZODB (http://svn.zope.org/ZODB/trunk/; likely won't be ported by us, too large, just maybe
-  keep an eye on other efforts)
+  keep an eye on other efforts; for example 
+  [[https://mail.zope.org/pipermail/zodb-dev/2011-September/014363.html]])
 
 # Already-ported Pyramid dependencies
 
@@ -29,6 +29,8 @@ Port to Python 3.2. Should remain compatible with 2.5, but not older.  This requ
 * repoze.lru (jbohman ported, released as 0.4)
 * zope.deprecation (chrism ported, released as 3.5.0)
 * WebTest (ported by gawel, released as 1.3.1)
+* WebOb (Joe Dallago: GSOC 2011 project, Chris McDonough picked up porting work, docs and testing work still
+  remains, but webob trunk at [[https://github.com/Pylons/webob]] has 3.2 support)
 
 # Pyramid dependencies removed (and thus dont need to be ported)
 
@@ -39,3 +41,5 @@ Port to Python 3.2. Should remain compatible with 2.5, but not older.  This requ
 * zope.i18nmessageid (transitive dep of zope.configuration; removed z.config dep in Pyramid 1.2a5+)
 * zope.schema (transitive dep of zope.configuration; removed z.config dep in Pyramid 1.2a5+)
 * zope.event (transitive dep of zope.component, will remove zope.component dep)
+
+Related Zope package info: [[http://permalink.gmane.org/gmane.comp.web.zope.devel/26373]]
