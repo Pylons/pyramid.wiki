@@ -4,7 +4,7 @@
 - toolbar screencast
 - readthedocs support for pylons project documentation
 - port transaction and zope.sqlalchemy to python 3
-- port pyramid_debugtoolbar and pyramid_exclog to python 3
+- port pyramid_debugtoolbar, pyramid_exclog, and pyramid_tm to python 3
 - do a tutorial walk-thru and identify hard to follow parts and suggest fixes
 - do a screencast of the tutorial
 - some kind of interactive shell for pyramid kinda like http://try.redis-db.com/
