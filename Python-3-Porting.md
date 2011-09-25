@@ -1,8 +1,8 @@
 The Pyramid master nominally runs on Python 3.2 (as of September 25, 2011).  It does not require a "translation" (via 2to3 or 3to2) but instead uses a single codebase that run under 2 and 3.
 
-Currently neither scaffolding ("paster create") or paster commands like "paster pshell" or "paster pview" work.  Also, some scaffolding dependencies such as zope.sqlalchemy and the transaction package are not yet ported.
+Currently neither scaffolding ("paster create") or paster commands like "paster pshell" or "paster pview" work.  Also, some scaffolding dependencies such as zope.sqlalchemy and the transaction package are not yet ported.  So it's not really "ready for prime time" yet.
 
-# Dependencies that need replacing (won't port)
+# Dependencies that need replacing
 
 PasteScript has not been ported, nor have its dependencies.  We likely will need to replace PasteScript rather than port it, unless someone is brave enough to do it in the meantime.  Here's a list of the resulting packages that don't work that we will need to replace.
 
@@ -17,6 +17,8 @@ PasteScript has not been ported, nor have its dependencies.  We likely will need
 * ZODB (http://svn.zope.org/ZODB/trunk/; likely won't be ported by us, too large, just maybe
   keep an eye on other efforts; for example 
   [[https://mail.zope.org/pipermail/zodb-dev/2011-September/014363.html]])
+* pyramid_debugtoolbar
+* pyramid_exclog
 
 # Already-ported Pyramid dependencies
 
@@ -30,9 +32,10 @@ PasteScript has not been ported, nor have its dependencies.  We likely will need
 * zope.deprecation (chrism ported, released as 3.5.0)
 * WebTest (ported by gawel, released as 1.3.1)
 * WebOb (Joe Dallago: GSOC 2011 project, Chris McDonough picked up porting work, docs and testing work still
-  remains, but webob trunk at [[https://github.com/Pylons/webob]] has 3.2 support)
+  remains, but webob trunk at [[https://github.com/Pylons/webob]] has 3.2 support, no release yet
+  save for zipballs such as the one at [[https://github.com/Pylons/webob/zipball/master]])
 
-# Pyramid dependencies removed (and thus dont need to be ported)
+# Pyramid dependencies removed (and thus didn't need to be ported)
 
 * zope.component (jbohman factored out "zope.registry" and placed it in zope SVN; also see
   [[https://mail.zope.org/pipermail/zope-dev/2011-August/043340.html]], this code was later moved 
