@@ -1,6 +1,26 @@
 The Pyramid master nominally runs on Python 3.2 (as of September 25, 2011).  It does not require a "translation" (via 2to3 or 3to2) but instead uses a single codebase that run under 2 and 3.
 
-Currently neither scaffolding ("paster create") or paster commands like "paster pshell" or "paster pview" work.  Also, some scaffolding dependencies such as zope.sqlalchemy and the transaction package are not yet ported.  So it's not really ready for general public usage yet.  However, it can be used by the curious hacker.  Below are the details.
+Currently neither scaffolding ("paster create") or paster commands like "paster pshell" or "paster pview" work.  Also, some scaffolding dependencies such as zope.sqlalchemy and the transaction package are not yet ported.  So it's not really ready for general public usage yet.  However, it can be used by the curious hacker under Python 3.2, like so:
+
+```python
+from pyramid.view import view_config
+from pyramid.config import Configurator
+from pyramid.response import Response
+from wsgiref.simple_server import make_server
+
+@view_config(route_name='test_page')
+def test_page(request):
+    return Response('Hello World')
+
+if __name__ == '__main__':
+    config = Configurator()
+    config.add_route('test_page', '/test')
+    config.scan('__main__')
+    httpd = make_server('', 8000, config.make_wsgi_app())
+    httpd.serve_forever()
+```
+
+Below are the details.
 
 # Dependencies that still need replacing
 
