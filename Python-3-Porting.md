@@ -36,7 +36,8 @@ The fact that these dependencies are missing makes it necessary to create a Pyra
 
 # Unported Pyramid scaffolding dependencies (required by Pyramid scaffolds, not core)
 
-* zope.sqlalchemy (http://svn.zope.org/zope.sqlalchemy/trunk/)
+* zope.sqlalchemy (http://svn.zope.org/zope.sqlalchemy/trunk/; blocked on test failures, see
+  http://svn.zope.org/zope.sqlalchemy/branches/chrism-py3/py3dev.txt?rev=122965&view=markup)
 * ZODB (http://svn.zope.org/ZODB/trunk/; likely won't be ported by us, too large, just maybe
   keep an eye on other efforts; for example 
   [[https://mail.zope.org/pipermail/zodb-dev/2011-September/014363.html]])
