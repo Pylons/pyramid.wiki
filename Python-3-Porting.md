@@ -36,7 +36,6 @@ The fact that these dependencies are missing makes it necessary to create a Pyra
 
 # Unported Pyramid scaffolding dependencies (required by Pyramid scaffolds, not core)
 
-* transaction (http://svn.zope.org/transaction/trunk/)
 * zope.sqlalchemy (http://svn.zope.org/zope.sqlalchemy/trunk/)
 * ZODB (http://svn.zope.org/ZODB/trunk/; likely won't be ported by us, too large, just maybe
   keep an eye on other efforts; for example 
@@ -60,6 +59,10 @@ We'll be porting these things over time, but as of this writing, none are known 
 * WebOb (Joe Dallago: GSOC 2011 project, Chris McDonough picked up porting work, docs and testing work still
   remains, but webob trunk at [[https://github.com/Pylons/webob]] has 3.2 support, no release yet
   save for zipballs such as the one at [[https://github.com/Pylons/webob/zipball/master]])
+
+# Already-ported Pyramid scaffolding dependencies
+
+* transaction (http://svn.zope.org/transaction/branches/chrism-py3/)
 
 # Pyramid dependencies removed (and thus didn't need to be ported)
 
