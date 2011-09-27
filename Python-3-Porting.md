@@ -36,13 +36,10 @@ The fact that these dependencies are missing makes it necessary to create a Pyra
 
 # Unported Pyramid scaffolding dependencies (required by Pyramid scaffolds, not core)
 
-* zope.sqlalchemy (http://svn.zope.org/zope.sqlalchemy/trunk/; blocked on test failures, see
-  http://svn.zope.org/zope.sqlalchemy/branches/chrism-py3/py3dev.txt?rev=122965&view=markup)
 * ZODB (http://svn.zope.org/ZODB/trunk/; likely won't be ported by us, too large, just maybe
   keep an eye on other efforts; for example 
   [[https://mail.zope.org/pipermail/zodb-dev/2011-September/014363.html]])
 * pyramid_debugtoolbar
-* pyramid_exclog
 
 We'll be porting these things over time, but as of this writing, none are known to work on Python 3.2.
 
@@ -64,6 +61,8 @@ We'll be porting these things over time, but as of this writing, none are known 
 # Already-ported Pyramid scaffolding dependencies
 
 * transaction (http://svn.zope.org/transaction/branches/chrism-py3/)
+* zope.sqlalchemy (http://svn.zope.org/zope.sqlalchemy/branches/chrism-py3/)
+* pyramid_exclog (version 0.5 released to PyPI, thanks to Joe Dallago).
 
 # Pyramid dependencies removed (and thus didn't need to be ported)
 
