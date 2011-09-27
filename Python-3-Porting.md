@@ -40,6 +40,7 @@ The fact that these dependencies are missing makes it necessary to create a Pyra
   keep an eye on other efforts; for example 
   [[https://mail.zope.org/pipermail/zodb-dev/2011-September/014363.html]])
 * pyramid_debugtoolbar
+* pyramid_tm
 
 We'll be porting these things over time, but as of this writing, none are known to work on Python 3.2.
 
@@ -68,10 +69,10 @@ We'll be porting these things over time, but as of this writing, none are known 
 
 * zope.component (jbohman factored out "zope.registry" and placed it in zope SVN; also see
   [[https://mail.zope.org/pipermail/zope-dev/2011-August/043340.html]], this code was later moved 
-  to zope.interface in version 3.8.0)
+  to zope.interface in version 3.8.0, removed z.component dep in Pyramid 1.3)
 * zope.configuration (removed core dependency on this in Pyramid 1.2a5+; still dep'ed on by pyramid_zcml)
 * zope.i18nmessageid (transitive dep of zope.configuration; removed z.config dep in Pyramid 1.2a5+)
 * zope.schema (transitive dep of zope.configuration; removed z.config dep in Pyramid 1.2a5+)
-* zope.event (transitive dep of zope.component, will remove zope.component dep)
+* zope.event (transitive dep of zope.component, removed zope.component dep in Pyramid 1.3)
 
 Related Zope package info: [[http://permalink.gmane.org/gmane.comp.web.zope.devel/26373]]
