@@ -36,12 +36,13 @@ The fact that these dependencies are missing makes it necessary to create a Pyra
 
 # Unported Pyramid scaffolding dependencies (required by Pyramid scaffolds, not core)
 
+* pyramid_debugtoolbar (https://github.com/Pylons/pyramid_debugtoolbar)
+
+# Scaffolding dependencies that won't be ported
+
 * ZODB (http://svn.zope.org/ZODB/trunk/; likely won't be ported by us, too large, just maybe
   keep an eye on other efforts; for example 
   [[https://mail.zope.org/pipermail/zodb-dev/2011-September/014363.html]])
-* pyramid_debugtoolbar
-
-We'll be porting these things over time, but as of this writing, none are known to work on Python 3.2.
 
 # Already-ported Pyramid dependencies
 
