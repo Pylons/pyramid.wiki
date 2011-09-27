@@ -40,7 +40,6 @@ The fact that these dependencies are missing makes it necessary to create a Pyra
   keep an eye on other efforts; for example 
   [[https://mail.zope.org/pipermail/zodb-dev/2011-September/014363.html]])
 * pyramid_debugtoolbar
-* pyramid_tm
 
 We'll be porting these things over time, but as of this writing, none are known to work on Python 3.2.
 
@@ -64,6 +63,7 @@ We'll be porting these things over time, but as of this writing, none are known 
 * transaction (http://svn.zope.org/transaction/branches/chrism-py3/)
 * zope.sqlalchemy (http://svn.zope.org/zope.sqlalchemy/branches/chrism-py3/)
 * pyramid_exclog (version 0.5 released to PyPI, thanks to Joe Dallago).
+* pyramid_tm (unreleased, but master version at https://github.com/Pylons/pyramid_tm is py3 compat)
 
 # Pyramid dependencies removed (and thus didn't need to be ported)
 
