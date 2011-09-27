@@ -28,7 +28,7 @@ Below are more details.
 
 PasteScript has not been ported, nor have its dependencies.  We likely will need to replace PasteScript rather than port it, unless someone is brave enough to do it in the meantime.  Here's a list of the resulting packages that don't work that we will need to replace.
 
-* Paste (won't port, will replace; see [[Glue]] and [[Pyramid 2 Brainstorm]])
+* Paste (won't port, will remove dependency; see [[Glue]] and [[Pyramid 2 Brainstorm]])
 * PasteScript (won't port, will replace; see also [[Glue]] and [[Pyramid 2 Brainstorm]]).
 
 The fact that these dependencies are missing makes it necessary to create a Pyramid app "by hand" (ala [[https://docs.pylonsproject.org/docs/pyramid_quick_tutorial.html]]) instead of using "paster create" to create a new project.
