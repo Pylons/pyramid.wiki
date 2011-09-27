@@ -29,8 +29,7 @@ Below are more details.
 PasteScript has not been ported, nor have its dependencies.  We likely will need to replace PasteScript rather than port it, unless someone is brave enough to do it in the meantime.  Here's a list of the resulting packages that don't work that we will need to replace.
 
 * Paste (won't port, will replace; see [[Pyramid 2 Brainstorm]])
-* PasteDeploy (won't port, will replace; see also [[https://github.com/wsgicabal/wiseguy]]; and [[Pyramid 2 Brainstorm]])
-* PasteScript (won't port, will replace; see also [[https://github.com/wsgicabal/wiseguy]] and [[Pyramid 2 Brainstorm]]).
+* PasteScript (won't port, will replace; see also [[Pyramid 2 Brainstorm]]).
 
 The fact that these dependencies are missing makes it necessary to create a Pyramid app "by hand" (ala [[https://docs.pylonsproject.org/docs/pyramid_quick_tutorial.html]]) instead of using "paster create" to create a new project.
 
@@ -58,6 +57,7 @@ The fact that these dependencies are missing makes it necessary to create a Pyra
 * WebOb (Joe Dallago: GSOC 2011 project, Chris McDonough picked up porting work, docs and testing work still
   remains, but webob trunk at [[https://github.com/Pylons/webob]] has 3.2 support, no release yet
   save for zipballs such as the one at [[https://github.com/Pylons/webob/zipball/master]])
+* PasteDeploy (already ported by agronholm, available in 1.5.0)
 
 # Already-ported Pyramid scaffolding dependencies
 
