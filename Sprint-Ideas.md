@@ -13,3 +13,4 @@
 - pycco style tutorial
 - refactor zilch (use debugtoolbar exc collecting instead of weberror), and more flexible storage/result interface, more 'deployable-ready' with pyramid apps
 - extensible pyramid dashboard app for apps needing an admin UI (error reporters, cache viewers, job runners, etc.)
+- api for resolving assets by asset spec
