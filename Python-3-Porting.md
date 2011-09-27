@@ -64,7 +64,7 @@ The fact that these dependencies are missing makes it necessary to create a Pyra
 * transaction (http://svn.zope.org/transaction/branches/chrism-py3/)
 * zope.sqlalchemy (http://svn.zope.org/zope.sqlalchemy/branches/chrism-py3/)
 * pyramid_exclog (version 0.5 released to PyPI, thanks to Joe Dallago).
-* pyramid_tm (unreleased, but master version at https://github.com/Pylons/pyramid_tm is py3 compat)
+* pyramid_tm (version 0.3, released to PyPI)
 
 # Pyramid dependencies removed (and thus didn't need to be ported)
 
