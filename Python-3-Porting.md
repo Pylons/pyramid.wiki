@@ -33,10 +33,6 @@ PasteScript has not been ported, nor have its dependencies.  We likely will need
 
 The fact that these dependencies are missing makes it necessary to create a Pyramid app "by hand" (ala [[https://docs.pylonsproject.org/docs/pyramid_quick_tutorial.html]]) instead of using "paster create" to create a new project.
 
-# Unported Pyramid scaffolding dependencies (required by Pyramid scaffolds, not core)
-
-* pyramid_debugtoolbar (https://github.com/Pylons/pyramid_debugtoolbar)
-
 # Scaffolding dependencies that won't be ported
 
 * ZODB (http://svn.zope.org/ZODB/trunk/; likely won't be ported by us, too large, just maybe
@@ -66,6 +62,7 @@ The fact that these dependencies are missing makes it necessary to create a Pyra
 * pyramid_exclog (version 0.5 released to PyPI, thanks to Joe Dallago).
 * pyramid_tm (version 0.3, released to PyPI)
 * pyramid_jinja2 (version 1.2, released to PyPI)
+* pyramid_debugtoolbar (version 0.9.4, released to PyPI)
 
 # Pyramid dependencies removed (and thus didn't need to be ported)
 
