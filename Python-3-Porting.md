@@ -75,3 +75,12 @@ The fact that these dependencies are missing makes it necessary to create a Pyra
 * zope.event (transitive dep of zope.component, removed zope.component dep in Pyramid 1.3)
 
 Related Zope package info: [[http://permalink.gmane.org/gmane.comp.web.zope.devel/26373]]
+
+# Non-coding tasks
+
+- Review documentation with an eye on the WebOb (1.2) and Pyramid (1.3) changelogs.
+
+- Remove pyramid_zodb scaffold and put into a separate package (ZODB wont work under Python 3).
+
+- Unrelated to porting but may want to take the opportunity to do it anyway; put Chameleon and Mako bindings
+  into separately installable packages and have scaffolding rely on them instead of the core.
