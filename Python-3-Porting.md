@@ -65,6 +65,7 @@ The fact that these dependencies are missing makes it necessary to create a Pyra
 * zope.sqlalchemy (http://svn.zope.org/zope.sqlalchemy/branches/chrism-py3/)
 * pyramid_exclog (version 0.5 released to PyPI, thanks to Joe Dallago).
 * pyramid_tm (version 0.3, released to PyPI)
+* pyramid_jinja2 (version 1.2, released to PyPI)
 
 # Pyramid dependencies removed (and thus didn't need to be ported)
 
