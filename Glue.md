@@ -14,4 +14,4 @@ Glue should do the following:
 
 A prototype exists at https://github.com/Pylons/glue.  The prototype depends on PasteDeploy (which already has machinery to read a Paste-compatible .ini file and do application serving).  It currently implements "create", "serve" and "help".
 
-The Pyramid branch named "feature.glue" replaces its Paste dependencies with the glue prototype and is able to create and serve projects from its internal scaffolding ala `glue create -t pyramid_starter foo; cd foo; $myenv/bin/python setup.py develop; $myenv/bin/glue serve development.ini`
+The Pyramid branch named "feature.glue" replaces its Paste dependencies with the glue prototype and is able to create and serve projects from its internal scaffolding ala `glue create -t pyramid_starter foo; cd foo; $myenv/bin/python setup.py develop; $myenv/bin/glue serve development.ini` on Python 2.6, 2.7 and Python 3.2.
