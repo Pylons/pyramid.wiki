@@ -84,3 +84,5 @@ Related Zope package info: [[http://permalink.gmane.org/gmane.comp.web.zope.deve
 
 - Unrelated to porting but may want to take the opportunity to do it anyway; put Chameleon and Mako bindings
   into separately installable packages and have scaffolding rely on them instead of the core.
+
+- Figure out which default WSGI server to use instead of `paste.httpserver`.
