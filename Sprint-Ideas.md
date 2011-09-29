@@ -3,8 +3,7 @@
 - pretty up debugger toolbar
 - toolbar screencast
 - readthedocs support for pylons project documentation
-- "glue" code and docs [[Glue]]
-- port pyramid_debugtoolbar to python 3
+- [[Glue]] code and docs
 - factor mako and chameleon templating bindings into external packages.
 - do a tutorial walk-thru and identify hard to follow parts and suggest fixes
 - do a screencast of the tutorial
