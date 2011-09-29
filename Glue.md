@@ -12,4 +12,6 @@ Glue should do the following:
   it should be able execute them.  It should also be willing to serve up an application/pipeline defined
   in an ini file.
 
-Glue will likely depend on PasteDeploy (which already has machinery to read a Paste-compatible .ini file and do application serving).  It will not, however, depend on Paste or PasteScript.
+A prototype exists at https://github.com/Pylons/glue.  The prototype depends on PasteDeploy (which already has machinery to read a Paste-compatible .ini file and do application serving).  It currently implements "create", "serve" and "help".
+
+The Pyramid branch named "feature.glue" replaces its Paste dependencies with the glue prototype and is able to create and serve projects from its internal scaffolding ala `glue create -t pyramid_starter foo; cd foo; $myenv/bin/python setup.py develop; $myenv/bin/glue serve development.ini`
