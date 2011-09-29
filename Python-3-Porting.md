@@ -86,3 +86,5 @@ Related Zope package info: [[http://permalink.gmane.org/gmane.comp.web.zope.deve
   into separately installable packages and have scaffolding rely on them instead of the core.
 
 - Figure out which default WSGI server to use instead of `paste.httpserver`.
+
+- Test under `mod_wsgi`.
