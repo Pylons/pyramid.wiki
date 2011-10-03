@@ -93,4 +93,5 @@ Related Zope package info: [[http://permalink.gmane.org/gmane.comp.web.zope.deve
   apps straight into production behind a proxy, as we used to with paste.httpserver; wsgiref makes no performance
   or security claims (except against).
 
-- Test under `mod_wsgi`.
+- Test under `mod_wsgi`.  Update: it runs but no "real" app has been tested within it.  That's because no
+  "real" app runs under Python 3.
