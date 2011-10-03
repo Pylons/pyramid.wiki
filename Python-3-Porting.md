@@ -85,6 +85,12 @@ Related Zope package info: [[http://permalink.gmane.org/gmane.comp.web.zope.deve
 - Unrelated to porting but may want to take the opportunity to do it anyway; put Chameleon and Mako bindings
   into separately installable packages and have scaffolding rely on them instead of the core.
 
-- Figure out which default WSGI server to use instead of `paste.httpserver`.
+- Figure out which default WSGI server to use instead of `paste.httpserver`.  There's a bit of difficulty here,
+  as the only WSGI servers that actually work under Python 3 are wsgiref and mod_wsgi.  The cherrypy server
+  is advertised to work, but has a few bugs preventing it from meeting the PEP 3333 spec (you can try it and see,
+  if you're curious; it won't serve any pages at all).  It's also not distributed separately from the
+  rest of the CherryPy framework.  If we go with wsgiref, we lose the ability to advise people to put their
+  apps straight into production behind a proxy, as we used to with paste.httpserver; wsgiref makes no performance
+  or security claims (except against).
 
 - Test under `mod_wsgi`.
