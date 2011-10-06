@@ -4,6 +4,9 @@
 - toolbar screencast
 - readthedocs support for pylons project documentation
 - Console scripts tests and docs (formerly [[Glue]])
+ - scaffolding template rendering machinery needs testing
+ - pyramid.scaffolds.template and friends
+ - all code that was moved in from pastescript
 - factor mako and chameleon templating bindings into external packages.
 - do a tutorial walk-thru and identify hard to follow parts and suggest fixes
 - do a screencast of the tutorial
