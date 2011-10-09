@@ -1,5 +1,6 @@
 # Sprint Ideas
 
+- allow better extension support for debugtoolbar
 - web-enabled interactive debugger ala pdb as toolbar extension (pie in sky) 
 - port Lingua to run also on Python 3: https://github.com/wichert/lingua
 - content population for http://pyramid.opencomparison.org/
