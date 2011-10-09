@@ -1,4 +1,4 @@
-Help me (Chris) create a resource for new users to learn PDB effectively.  I'll use the result of our efforts as a PyCon talk, to be recorded, so we can point new users at the result.
+Help me (Chris) create a resource for new users to learn PDB effectively.  I'll use the result of our efforts as a PyCon talk, to be recorded, so we can point new users at the result.  Here's the beginnings of an outline for such a talk:
 
 PDB is an interactive debugging environment for Python programs. It allows
 you to pause your program, look at the values of variables, and watch program
