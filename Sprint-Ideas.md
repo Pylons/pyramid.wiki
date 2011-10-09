@@ -1,5 +1,6 @@
 # Sprint Ideas
 
+- Change licenses for all Pylons projects to 3-clause BSD or MIT equivalent (from RPL)
 - SEO optimization for Pyramid docs
 - allow better extension support for debugtoolbar
 - web-enabled interactive debugger ala pdb as toolbar extension (pie in sky) 
