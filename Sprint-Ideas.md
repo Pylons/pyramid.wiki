@@ -1,5 +1,6 @@
 # Sprint Ideas
 
+- Add better docs about how Python packages relate to Python modules.
 - Change licenses for all Pylons projects to 3-clause BSD or MIT equivalent (from RPL)
 - SEO optimization for Pyramid docs
 - allow better extension support for debugtoolbar
