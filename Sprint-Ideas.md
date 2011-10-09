@@ -14,7 +14,7 @@
 - content population for http://pyramid.opencomparison.org/
 - some kind of interactive shell for pyramid kinda like http://try.redis-db.com/
 
-## Focused tasks
+## Focused tasks (require specific knowledge or context)
 
 - allow better extension support for debugtoolbar
 - web-enabled interactive debugger ala pdb as toolbar extension (pie in sky) 
