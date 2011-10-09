@@ -1,5 +1,6 @@
 # Sprint Ideas
 
+- reorganize cookbook
 - pdb tutorial
 - pretty up debugger toolbar
 - toolbar screencast
