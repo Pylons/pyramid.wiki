@@ -1,5 +1,6 @@
 # Sprint Ideas
 
+- port Lingua to run also on Python 3: https://github.com/wichert/lingua
 - content population for http://pyramid.opencomparison.org/
 - get cherrypy wsgi server up to spec for pep 3333
 - reorganize cookbook
