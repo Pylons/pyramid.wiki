@@ -12,3 +12,5 @@
 - Communication Channels, Pylonsproject blog / twitter.  Who will update it?
 
 - BSD/MIT licensing for all projects.
+
+- PyCon booth
