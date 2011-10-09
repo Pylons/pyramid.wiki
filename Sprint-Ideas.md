@@ -1,5 +1,6 @@
 # Sprint Ideas
 
+- content population for http://pyramid.opencomparison.org/
 - get cherrypy wsgi server up to spec for pep 3333
 - reorganize cookbook
 - [[PDB Tutorial]]
