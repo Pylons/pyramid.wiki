@@ -2,4 +2,4 @@
 
 - Can we give the IP of our code to http://sfconservancy.org/ ?
 
-- Governance model
+- Governance model ("PR Secretary", "Community Organizer", etc)
