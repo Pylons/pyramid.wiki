@@ -3,7 +3,7 @@
 - port Lingua to run also on Python 3: https://github.com/wichert/lingua
 - content population for http://pyramid.opencomparison.org/
 - get cherrypy wsgi server up to spec for pep 3333
-- reorganize cookbook
+- edit and reorganize cookbook at https://github.com/Pylons/pyramid_cookbook
 - [[PDB Tutorial]]
 - pretty up debugger toolbar
 - toolbar screencast
