@@ -16,3 +16,7 @@
 - PyCon booth
 
 - "Pylons Project" .. folks have opinions about this vs. Pyramid
+
+- How do we collaborate with Plone folks better?
+
+- How do we collaborate with Django / Flask people better?
