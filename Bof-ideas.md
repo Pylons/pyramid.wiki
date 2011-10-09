@@ -9,8 +9,6 @@
 
 - How do we collaborate better with pyladies?  They have offered to help us organize a conf in LA soon.
 
-- Communication Channels
-
-- Pylonsproject blog / twitter.  Who will update it?
+- Communication Channels, Pylonsproject blog / twitter.  Who will update it?
 
 - BSD/MIT licensing for all projects.
