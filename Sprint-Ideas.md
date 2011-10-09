@@ -9,11 +9,11 @@
 - Pyramid tutorial screencast
 - Do a tutorial walk-thru and identify hard to follow parts and suggest fixes
 - [[PDB Tutorial]]
+- Add better docs about how Python packages relate to Python modules.
+- SEO optimization for Pyramid docs
 
 ## Focused tasks
 
-- Add better docs about how Python packages relate to Python modules.
-- SEO optimization for Pyramid docs
 - allow better extension support for debugtoolbar
 - web-enabled interactive debugger ala pdb as toolbar extension (pie in sky) 
 - content population for http://pyramid.opencomparison.org/
