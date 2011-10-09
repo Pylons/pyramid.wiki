@@ -7,3 +7,5 @@ Welcome to the pyramid wiki!
 [[Pyramid 2 Brainstorm]]: Ideas for Pyramid 2
 
 [[Sprint Ideas]]: Ideas for pending conference sprints
+
+[[BOF Ideas]]: Ideas for pending conference birds-of-a-feather sessions
