@@ -1,5 +1,6 @@
 # Sprint Ideas
 
+- pdb tutorial
 - pretty up debugger toolbar
 - toolbar screencast
 - readthedocs support for pylons project documentation
