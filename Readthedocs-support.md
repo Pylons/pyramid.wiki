@@ -10,4 +10,4 @@ We'd like to set up a [Read the Docs](http://read-the-docs.readthedocs.org/en/la
 
 - Automatically publish new revision of docs when a tag is made to git
 
-- Automatically update a dev version of the docs for each package every X minutes
+- Automatically update a dev version of the docs for each package every X minutes, or on each commit?
