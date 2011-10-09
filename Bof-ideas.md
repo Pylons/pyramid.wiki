@@ -14,3 +14,5 @@
 - BSD/MIT licensing for all projects.
 
 - PyCon booth
+
+- "Pylons Project" .. folks have opinions about this vs. Pyramid
