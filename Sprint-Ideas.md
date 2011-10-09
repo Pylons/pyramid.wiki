@@ -1,5 +1,6 @@
 # Sprint Ideas
 
+- get cherrypy wsgi server up to spec for pep 3333
 - reorganize cookbook
 - pdb tutorial
 - pretty up debugger toolbar
