@@ -2,10 +2,9 @@
 
 - Can we give the IP of our code to http://sfconservancy.org/ ?
 
-- Governance model ("PR Secretary", "Community Organizer", etc)
+- Governance model ("PR Secretary", "Community Organizer", "Release Manager", etc)
 
-- Would be nice to have like the community outreach person sort of troll for upcoming conferences and try to get
-  folks to give pyramid talks there.
+- Would be nice to have like the community outreach person sort of troll for upcoming conferences and try to get folks to give pyramid talks there.
 
 - How do we collaborate better with pyladies?  They have offered to help us organize a conf in LA soon.
 
