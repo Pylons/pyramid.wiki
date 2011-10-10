@@ -2,6 +2,7 @@
 
 ## "All Hands" Tasks (good for beginners)
 
+- Create a site which showcases existing Pyramid/Pylons-powered websites.
 - Change licenses for all Pylons projects to 3-clause BSD or MIT equivalent (from RPL)
 - port Lingua to run also on Python 3: https://github.com/wichert/lingua
 - edit and reorganize cookbook at https://github.com/Pylons/pyramid_cookbook
