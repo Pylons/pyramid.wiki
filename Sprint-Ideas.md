@@ -17,6 +17,7 @@
 
 ## Focused tasks (require specific knowledge or context)
 
+- Better "pserve" unit tests
 - allow better extension support for debugtoolbar
 - web-enabled interactive debugger ala pdb as toolbar extension (pie in sky) 
 - get cherrypy wsgi server up to spec for pep 3333
