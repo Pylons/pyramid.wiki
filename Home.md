@@ -9,3 +9,5 @@ Welcome to the pyramid wiki!
 [[Sprint Ideas]]: Ideas for pending conference sprints
 
 [[BOF Ideas]]: Ideas for pending conference birds-of-a-feather sessions
+
+[[PyCon 2021]]: PyCon 2012 Planning
