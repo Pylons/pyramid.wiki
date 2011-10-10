@@ -18,6 +18,8 @@
 
 ## Focused tasks (require specific knowledge or context)
 
+- Action introspection
+- Make it easier to debug i18n problems
 - Fix tox to cope with the ability to test distributions that have namespace package dependencies (e..g.
   "transaction").
 - "Route groups" for Pyramid (see https://github.com/Pylons/pyramid/issues/254)
