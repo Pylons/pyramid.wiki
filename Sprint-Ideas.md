@@ -17,6 +17,7 @@
 
 ## Focused tasks (require specific knowledge or context)
 
+- Merge "transaction" chrism-py3 branch to trunk and release.
 - Better "pserve" unit tests
 - allow better extension support for debugtoolbar
 - web-enabled interactive debugger ala pdb as toolbar extension (pie in sky) 
