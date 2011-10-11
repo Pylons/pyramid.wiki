@@ -27,7 +27,8 @@
 - Better "pserve" unit tests
 - allow better extension support for debugtoolbar
 - web-enabled interactive debugger ala pdb as toolbar extension (pie in sky) 
-- get cherrypy wsgi server up to spec for pep 3333
+- get cherrypy wsgi server up to spec for pep 3333, add wsgiserver tests, package separately from cp
+  using externals or other version control equivalent.
 - pretty up debugger toolbar
 - [[Readthedocs Support]] for pylons project documentation
 - factor mako and chameleon templating bindings into external packages.
