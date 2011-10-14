@@ -20,6 +20,7 @@
 
 ## Focused tasks (require specific knowledge or context)
 
+- X-platform (Win/UNIX/py2/py3/pypy) session storage
 - Action introspection
 - Make it easier to debug i18n problems
 - Fix tox to cope with the ability to test distributions that have namespace package dependencies (e..g.
