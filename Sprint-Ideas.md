@@ -26,7 +26,6 @@
 - Fix tox to cope with the ability to test distributions that have namespace package dependencies (e..g.
   "transaction").
 - "Route groups" for Pyramid (see https://github.com/Pylons/pyramid/issues/254)
-- Merge "transaction" chrism-py3 branch to trunk and release.
 - Better "pserve" unit tests
 - allow better extension support for debugtoolbar
 - web-enabled interactive debugger ala pdb as toolbar extension (pie in sky) 
