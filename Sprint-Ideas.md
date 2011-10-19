@@ -16,8 +16,7 @@
 - content population for http://pyramid.opencomparison.org/
 - some kind of interactive shell for pyramid kinda like http://try.redis-db.com/
 - Figure out how to test Pyramid on Google App Engine beta (2.7)
-- get cherrypy wsgi server up to spec for pep 3333, add wsgiserver tests, package separately from cp
-  using externals or other version control equivalent.
+- Add tests to cherrypy for wsgi server(s).
 
 ## Focused tasks (require specific knowledge or context)
 
