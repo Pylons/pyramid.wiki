@@ -2,7 +2,7 @@
 
 ## "All Hands" Tasks (good for beginners)
 
-- Convert debugtoolbar templates to Mako or Chameleon.
+- Render project package docs to readthedocs.org.
 - Create a site which showcases existing Pyramid/Pylons-powered websites.
 - Change licenses for all Pylons projects to 3-clause BSD or MIT equivalent (from RPL)
 - port Lingua to run also on Python 3: https://github.com/wichert/lingua
