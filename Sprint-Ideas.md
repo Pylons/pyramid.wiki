@@ -21,6 +21,11 @@
 
 ## Focused tasks (require specific knowledge or context)
 
+- Change starter scaffold to use url dispatch by default.
+- Change all scaffolding to use @view_config rather than add_view; also requires
+  changing tutorials (they are based on scaffolding).
+- Move "routesalchemy" scaffold into "alchemy" scaffold; remove "routesalchemy" scaffold;
+  requires change to wiki2 tutorial.
 - Add pyramid_simpleform-like capabilities to Deform.
 - X-platform (Win/UNIX/py2/py3/pypy) session storage
 - Action introspection
