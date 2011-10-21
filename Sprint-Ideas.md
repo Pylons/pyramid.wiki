@@ -2,6 +2,7 @@
 
 ## "All Hands" Tasks (good for beginners)
 
+- (for plone/zope folks) add tox.ini to your favorite zope package
 - port pyramid_mailer so it runs on python 3 too.
 - Render project package docs to readthedocs.org.
 - Create a site which showcases existing Pyramid/Pylons-powered websites.
