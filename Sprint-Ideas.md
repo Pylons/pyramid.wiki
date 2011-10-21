@@ -2,6 +2,7 @@
 
 ## "All Hands" Tasks (good for beginners)
 
+- port pyramid_mailer so it runs on python 3 too.
 - Render project package docs to readthedocs.org.
 - Create a site which showcases existing Pyramid/Pylons-powered websites.
 - Change licenses for all Pylons projects to 3-clause BSD or MIT equivalent (from RPL)
