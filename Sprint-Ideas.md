@@ -4,10 +4,11 @@
 
 - (for plone/zope folks) add tox.ini to your favorite zope package
 - port pyramid_mailer so it runs on python 3 too.
+- port pyramid_handlers to Python 3.
+- port Lingua to run also on Python 3: https://github.com/wichert/lingua
 - Render project package docs to readthedocs.org.
 - Create a site which showcases existing Pyramid/Pylons-powered websites.
-- Change licenses for all Pylons projects to 3-clause BSD or MIT equivalent (from RPL)
-- port Lingua to run also on Python 3: https://github.com/wichert/lingua
+- Change licenses for all Pylons projects to 2-clause BSD or MIT equivalent (from RPL)
 - edit and reorganize cookbook at https://github.com/Pylons/pyramid_cookbook
 - Debug toolbar screencast
 - Pyramid tutorial screencast
