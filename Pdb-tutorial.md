@@ -15,7 +15,7 @@ users how to use PDB to troubleshoot existing code.
 
 - When is it really not reasonable?
 
-    - In production
+    - In production. Otherwise, it should be used in all stages of development.
 
 - Modes of pdb usage
 
