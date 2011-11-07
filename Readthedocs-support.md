@@ -22,6 +22,6 @@ Update documentation procedure
 - Remove docs/_themes directory if it exists
 - Do `git submodule add git://github.com/Pylons/pylons_sphinx_theme.git docs/_themes`
 - In Makefile change the line under _themes: for `cd ..; git submodule update --init; cd docs`
-- Add an rtd_requirements.txt file in the project root with this content; `repoze.sphinx.autointerface`
+- Add an rtd.txt file in the project root with this content; `repoze.sphinx.autointerface`
 - Test out the building process in docs directory with this command; `make clean html`
 - Send a pull request
