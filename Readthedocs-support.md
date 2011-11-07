@@ -18,7 +18,7 @@ Update documentation procedure
 - Connect to github.com, and create an account if you don't have one
 - Verify if the project you're looking for is already updated
 - Fork the project to your own account, i.e. pyramid_beaker
-- Remove _themes from docs/.gitignore
+- Remove docs/_themes from .gitignore and/or _themes from docs/.gitignore
 - Remove docs/_themes directory if it exists
 - Do `git submodule add git://github.com/Pylons/pylons_sphinx_theme.git docs/_themes`
 - In Makefile change the line under _themes: for `cd ..; git submodule update --init; cd docs`
