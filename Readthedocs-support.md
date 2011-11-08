@@ -26,3 +26,9 @@ Update documentation procedure
 - Add an rtd.txt file in the project root with this content; `repoze.sphinx.autointerface` and/or any other required package
 - Test out the building process in docs directory with this command; `make clean html`
 - Send a pull request
+
+
+Next steps
+==========
+
+ - fix urls/links in distribution docs which point t other pylons project projects
