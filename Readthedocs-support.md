@@ -14,19 +14,18 @@ We'd like to set up a [Read the Docs](http://read-the-docs.readthedocs.org/en/la
 
 Update documentation procedure
 ==============================
-
 - Connect to github.com, and create an account if you don't have one
 - Verify if the project you're looking for is already updated
 - Fork the project to your own account, i.e. pyramid_beaker
-- Remove docs/_themes from .gitignore and/or _themes from docs/.gitignore
+- Remove entry for _themes in .gitmodule or .gitmodule itself if _themes the only one listed
+- Run git rm --cached docs/_themes (or _themes depending of the package)
 - Remove docs/_themes directory if it exists
-- Do `git submodule add git://github.com/Pylons/pylons_sphinx_theme.git docs/_themes`
-- In Makefile remove any trailing slash to _theme i.e: _themes/
-- In Makefile change the line under _themes: for `cd ..; git submodule update --init; cd docs`
+- Add docs/_themes to .gitignore and/or _themes to docs/.gitignore
+- In Makefile remove any entries for _themes
+- Add [this snippet](https://gist.github.com/1397824) in conf.py under Options for HTML Output
 - Add an rtd.txt file in the project root with this content; `repoze.sphinx.autointerface` and/or any other required package
 - Test out the building process in docs directory with this command; `make clean html`
 - Send a pull request
-
 
 Next steps
 ==========
