@@ -22,7 +22,7 @@ We've replaced use of the Paste httpserver with the wsgiref server in the scaffo
 
 Instead of:
 
-   use = egg:Paste#httpserver
+    use = egg:Paste#httpserver
 
 Note that this is purely a default to make it possible to use the same scaffolding under Python 2 and Python 3; people running Pyramid under Python 2 can still manually install Paste and use the Paste httpserver by replacing the former line with the latter.
 
