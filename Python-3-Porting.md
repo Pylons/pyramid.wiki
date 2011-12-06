@@ -28,7 +28,7 @@ Note that this is purely a default to make it possible to use the same scaffoldi
 
 Since we no longer depend on PasteScript, instead of running a Pyramid project created via a scaffold using "paster serve", you now must use the "pserve" command:
 
-   pserve development.ini
+    pserve development.ini
 
 Using "pserve" and "pcreate" will work under both Python 2 and Python 3.   The ini configuration file format has not changed.  Python 2 users can install PasteScript manually and use "paster serve" and "paster create" instead if they like.
 
