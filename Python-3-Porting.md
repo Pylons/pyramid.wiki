@@ -1,4 +1,4 @@
-The Pyramid master branch runs on Python 3.2 (as of September 25, 2011).  The result will eventually be released as Pyramid 1.3.X.  Thanks to Joe Dallago and Joel Bohmann, our GSOC 2011 students who helped with a lot of porting efforts.
+The Pyramid master branch runs on Python 3.2 (as of September 25, 2011).  The result will eventually be released as Pyramid 1.3.X.  Thanks to Joe Dallago and Joel Bohman, our GSOC 2011 students who helped with a lot of porting efforts.
 
 Pyramid's Python 3 compatibility does not require a "translation" (via 2to3 or 3to2) but instead uses a single codebase that run under 2 and 3.  Python 3 compatiible releases of all critical core and scaffolding dependencies (e.g. zope.sqlalchemy, transaction, zope.interface, etc) have been made to PyPI.
 
