@@ -1,35 +1,36 @@
-The Pyramid master branch runs on Python 3.2 (as of September 25, 2011).  It does not require a "translation" (via 2to3 or 3to2) but instead uses a single codebase that run under 2 and 3.
+The Pyramid master branch runs on Python 3.2 (as of September 25, 2011).  The result will eventually be released as Pyramid 1.3.X.
 
-Currently neither scaffolding ("paster create") or paster commands like "paster pshell" or "paster pview" work.  Also, some scaffolding dependencies such as zope.sqlalchemy and the transaction package are not yet ported, or, if they are, haven't had a general release yet.  So it's not really ready for general public usage yet.  However, it can be used by the curious hacker under Python 3.2, like so:
+Pyramid's Python 3 compatibility does not require a "translation" (via 2to3 or 3to2) but instead uses a single codebase that run under 2 and 3.  Python 3 compatiible releases of all critical core and scaffolding dependencies (e.g. zope.sqlalchemy, transaction, zope.interface, etc) have been made to PyPI.
 
-```python
-from pyramid.view import view_config
-from pyramid.config import Configurator
-from pyramid.response import Response
-from wsgiref.simple_server import make_server
+# Version compatibility constraints
 
-@view_config(route_name='test_page')
-def test_page(request):
-    return Response('Hello World')
+Pyramid 1.3 will run under Python 2.6, 2.7, and 3.2.  It will no longer support Python 2.5 in any form, and does not support any version of Python 3.0 or 3.1.
 
-if __name__ == '__main__':
-    config = Configurator()
-    config.add_route('test_page', '/test')
-    config.scan('__main__')
-    httpd = make_server('', 8000, config.make_wsgi_app())
-    httpd.serve_forever()
-```
+# Disused dependencies
 
-Below are more details.
+Paste nor PasteScript (which were dependencies of Pyramid 1.0+) have not been ported to Python 3, and likely won't be.  As a result, we've replaced PasteScript commands with Pyramid-specific analogues.  Previously you created a Pyramid application like so:
 
-# Dependencies that still need replacing
+    paster create -t pyramid_starter foo
 
-PasteScript has not been ported, nor have its dependencies.  We likely will need to replace PasteScript rather than port it, unless someone is brave enough to do it in the meantime.  Here's a list of the resulting packages that don't work that we will need to replace.
+Now you create it like so (scaffolding names and flags have also changed):
 
-* Paste (won't port, will remove dependency; see [[Glue]] and [[Pyramid 2 Brainstorm]])
-* PasteScript (won't port, will replace; see also [[Glue]] and [[Pyramid 2 Brainstorm]]).
+    pcreate -s starter foo
 
-The fact that these dependencies are missing makes it necessary to create a Pyramid app "by hand" (ala [[https://docs.pylonsproject.org/docs/pyramid_quick_tutorial.html]]) instead of using "paster create" to create a new project.
+We've replaced use of the Paste httpserver with the wsgiref server in the scaffolds, so once you create a project from a scaffold, its "development.ini" will have the following line:
+
+    use = egg:pyramid#wsgref
+
+Instead of:
+
+   use = egg:Paste#httpserver
+
+Note that this is purely a default to make it possible to use the same scaffolding under Python 2 and Python 3; people running Pyramid under Python 2 can still manually install Paste and use the Paste httpserver by replacing the former line with the latter.
+
+Since we no longer depend on PasteScript, instead of running a Pyramid project created via a scaffold using "paster serve", you now must use the "pserve" command:
+
+   pserve development.ini
+
+Using "pserve" and "pcreate" will work under both Python 2 and Python 3.   The ini configuration file format has not changed.  Python 2 users can install PasteScript manually and use "paster serve" and "paster create" instead if they like.
 
 # Scaffolding dependencies that won't be ported
 
@@ -37,30 +38,29 @@ The fact that these dependencies are missing makes it necessary to create a Pyra
   keep an eye on other efforts; for example 
   [[https://mail.zope.org/pipermail/zodb-dev/2011-September/014363.html]])
 
-# Already-ported Pyramid dependencies
+# Pyramid dependencies that required testing/porting under Python 3
 
 * Chameleon (already worked under Py2.5 and Py3.2)
 * Mako (already worked under Py2.4-Py3.2)
 * MarkupSafe (already worked under Py2.4-Py3.2)
-* translationstring (merged jayd3e's py3 branch to trunk, released as 0.4)
-* venusian (jbohman ported, released as 1.0a1)
+* translationstring (released as 0.4)
+* venusian (released as 1.0a1)
 * zope.interface (ported as of 3.6.0+)
-* repoze.lru (jbohman ported, released as 0.4)
-* zope.deprecation (chrism ported, released as 3.5.0)
-* WebTest (ported by gawel, released as 1.3.1)
-* WebOb (Joe Dallago: GSOC 2011 project, Chris McDonough picked up porting work, docs and testing work still
-  remains, but webob trunk at [[https://github.com/Pylons/webob]] has 3.2 support, no release yet
-  save for zipballs such as the one at [[https://github.com/Pylons/webob/zipball/master]])
-* PasteDeploy (already ported by agronholm, available in 1.5.0)
+* repoze.lru (released as 0.4)
+* zope.deprecation (released as 3.5.0)
+* WebTest (released as 1.3.1)
+* WebOb (released as 1.2a1)
+* PasteDeploy (released as 1.5.0)
 
-# Already-ported Pyramid scaffolding dependencies
+# Pyramid scaffolding dependencies that required porting/testing under Python 3.
 
-* transaction (http://svn.zope.org/transaction/branches/chrism-py3/)
-* zope.sqlalchemy (http://svn.zope.org/zope.sqlalchemy/branches/chrism-py3/)
-* pyramid_exclog (version 0.5 released to PyPI, thanks to Joe Dallago).
-* pyramid_tm (version 0.3, released to PyPI)
-* pyramid_jinja2 (version 1.2, released to PyPI)
-* pyramid_debugtoolbar (version 0.9.4, released to PyPI)
+* transaction (released as 1.2.0)
+* zope.sqlalchemy (released as 0.7)
+* pyramid_exclog (released as 0.5).
+* pyramid_tm (released as 0.3)
+* pyramid_jinja2 (released as 1.2)
+* pyramid_debugtoolbar (released as 0.9.4)
+* pyramid_zcml (released as 0.8)
 
 # Pyramid dependencies removed (and thus didn't need to be ported)
 
@@ -74,22 +74,19 @@ The fact that these dependencies are missing makes it necessary to create a Pyra
 
 Related Zope package info: [[http://permalink.gmane.org/gmane.comp.web.zope.devel/26373]]
 
-# Non-coding tasks
+# Remaining tasks
 
 - Review documentation with an eye on the WebOb (1.2) and Pyramid (1.3) changelogs.
 
-- Remove pyramid_zodb scaffold and put into a separate package (ZODB wont work under Python 3).
+- Remove pyramid_zodb scaffold and put into a separate package (ZODB wont work under Python 3)?
 
 - Unrelated to porting but may want to take the opportunity to do it anyway; put Chameleon and Mako bindings
   into separately installable packages and have scaffolding rely on them instead of the core.
 
-- Figure out which default WSGI server to use instead of `paste.httpserver`.  There's a bit of difficulty here,
-  as the only WSGI servers that actually work under Python 3 are wsgiref and mod_wsgi.  The cherrypy server
-  is advertised to work, but has a few bugs preventing it from meeting the PEP 3333 spec (you can try it and see,
-  if you're curious; it won't serve any pages at all).  It's also not distributed separately from the
+- Figure out which default WSGI server to use instead of `wsgiref`.  The cherrypy server would be great
+  but it lacks tests independent of the CherryPy framework and it's not distributed separately from the
   rest of the CherryPy framework.  If we go with wsgiref, we lose the ability to advise people to put their
   apps straight into production behind a proxy, as we used to with paste.httpserver; wsgiref makes no performance
   or security claims (except against).
 
-- Test under `mod_wsgi`.  Update: it runs but no "real" app has been tested within it.  That's because no
-  "real" app runs under Python 3.
+Thanks to Joe Dallago and Joel Bohmann, our GSOC 2011 students who helped with a lot of porting efforts.
