@@ -45,7 +45,7 @@ Using "pserve" and "pcreate" will work under both Python 2 and Python 3.   The i
 * MarkupSafe (already worked under Py2.4-Py3.2)
 * translationstring (released as 0.4)
 * venusian (released as 1.0a1)
-* zope.interface (ported as of 3.6.0+)
+* zope.interface (released as 3.6.0)
 * repoze.lru (released as 0.4)
 * zope.deprecation (released as 3.5.0)
 * WebTest (released as 1.3.1)
