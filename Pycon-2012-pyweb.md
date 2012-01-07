@@ -52,7 +52,7 @@ useful to get together and do the following things:
 It would be great to get some of the "core committer" type folks from the
 Python web community involved in the summit.  That's why you're receiving
 this email.  It's my intent to mail at least one contributor from each of the
-following communities: Django, Web2Py, Zope 2, Grok, Bluebream.Zope 3,
+following communities: Django, Web2Py, Zope 2, Grok, Bluebream.Zope 3, Plone,
 Turbogears, Twisted, WebCore, Flask, Bobo, Cherrypy, Webob, GAE, web.py,
 WSGI, mod_wsgi (if there are any major communities you believe I've missed in
 this list, please let me know).
