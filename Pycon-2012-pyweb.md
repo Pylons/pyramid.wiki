@@ -66,20 +66,22 @@ something like the below.
 
 9:00  - 9:15 Introduction
 
-9:15  - 10:00 Creating a Better Deployment Story (panel)
+9:15 - 9:45 Keynote
 
-10:15 - 11:00 Porting to Python 3 (panel)
+9:45  - 10:30 Creating a Better Deployment Story (panel). Topic: Deploy your web app easy-peasy style.
 
-11:15 - 12:00 Factoring Code for Reuse (panel)
+10:45 - 11:30 Porting to Python 3 (panel). Topic: best practices, things to avoid, what has been ported.
 
-12:00 - 1:00 lunch
+11:45 - 12:30 Factoring Code for Reuse (panel). Topic: reusable libraries, apps, plugins, etc.
 
-1:00  - 2:00 State-Of <insert your framework/app/library here> Multi-Talk
+12:30 - 1:30 lunch
+
+1:30  - 2:30 State-Of <insert your framework/app/library here> Multi-Talk
              (10 minutes on your stuff, max of 6 participants)
 
-2:15  - 3:00 Promoting Python for Web Use (panel)
+2:45  - 3:30 Promoting Python for Web Use (panel)
 
-3:15  - 5:00 Lightning talks (5 minutes apiece)
+3:45  - 5:15 Lightning talks (5 minutes apiece)
 
 Better suggestions for structure and/or content are welcome, this is just my
 own proposal.
