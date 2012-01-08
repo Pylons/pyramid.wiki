@@ -8,4 +8,3 @@ This will be an awesome to time to hang out with all the folks who you always se
 
 Please message michr / blaflamme / mcdonc on GitHub if you are interested.
 
-[[Slotting]]
