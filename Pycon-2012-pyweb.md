@@ -100,3 +100,5 @@ your committment to do one (or a few) of the following:
 
 - Prepare a lightning talk (suggestions: good and bad design decisions in
   your project, cool corner areas of your project).
+
+[[Slotting]]
