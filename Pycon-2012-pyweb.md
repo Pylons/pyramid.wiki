@@ -66,13 +66,11 @@ something like the below.
 
 9:00  - 9:15 Introduction
 
-9:15 - 9:45 Keynote
+9:30  - 10:15 Creating a Better Deployment Story (panel). Topic: Deploy your web app easy-peasy style.
 
-9:45  - 10:30 Creating a Better Deployment Story (panel). Topic: Deploy your web app easy-peasy style.
+10:30 - 11:15 Porting to Python 3 (panel). Topic: best practices, things to avoid, what has been ported.
 
-10:45 - 11:30 Porting to Python 3 (panel). Topic: best practices, things to avoid, what has been ported.
-
-11:45 - 12:30 Factoring Code for Reuse (panel). Topic: reusable libraries, apps, plugins, etc.
+11:30 - 12:15 Factoring Code for Reuse (panel). Topic: reusable libraries, apps, plugins, etc.
 
 12:30 - 1:30 lunch
 
