@@ -1,6 +1,6 @@
 With some generosity from Cars.com thanks to Michael Ryabushkin, a
 contribution of space from PyCon thanks to Jesse Noller, and some prompting
-by Doug Hellmann, if we can get some attendance, we'll able to have a "Web
+by Doug Hellmann, if we can get some attendance, we'll be able to have a "Web
 Development Summit" at PyCon in Santa Clara this year.  It will take place on
 one of the two "tutorial days" before the conference.  It will not compete
 with the language summit (that will be on a different day).
