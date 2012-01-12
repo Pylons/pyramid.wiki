@@ -25,7 +25,7 @@ folks to really talk to people they don't already know pretty well.
 
 What'd be really cool is to have a little miniconference of just the folks
 who produce Web-oriented Python software (frameworks, applications,
-libraries). An attendance of fewer than maybe 50 would be great, with good
+libraries). An attendance of 75-85 is planned with good
 representation from members of the major web frameworks, apps, and libraries.
 
 In particular, at such a minconference, I think it would be really fun and
