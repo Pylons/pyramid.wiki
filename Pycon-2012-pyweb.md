@@ -72,7 +72,7 @@ something like the below.
 
 11:30 - 12:15 Factoring Code for Reuse (panel). Topic: reusable libraries, apps, plugins, etc.
 
-12:30 - 1:30 lunch
+12:30 - 1:30 lunch (generously provided by PyCon)
 
 1:30  - 2:30 State-Of <insert your framework/app/library here> Multi-Talk
              (10 minutes on your stuff, max of 6 participants)
