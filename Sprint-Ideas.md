@@ -33,7 +33,6 @@
 - allow better extension support for debugtoolbar
 - web-enabled interactive debugger ala pdb as toolbar extension (pie in sky) 
 - pretty up debugger toolbar
-- [[Readthedocs Support]] for pylons project documentation
 - add warning messages to old versions of documentation and link to latest release
 - factor mako and chameleon templating bindings into external packages.
 - pycco style tutorial
