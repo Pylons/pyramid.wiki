@@ -21,7 +21,7 @@ Mike Orr is writing a "Pyramid for Pylons Users" guide for the Cookbook, and wil
 
 # Potential changes
 
-_None yet._
+A three-level structure of a Users Manual (everyday usage using Pyramids built-in scaffolds), an Advanced manual (more esoteric customizations you can make), and a Framework Developer's manual (super-advanced material for those writing higher-level frameworks or who want to learn about Pyramid's internals).
 
 # How can I contribute?
 
