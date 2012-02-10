@@ -27,7 +27,7 @@ A three-level structure of a Users Manual (everyday usage using Pyramids built-i
 
 If you have a short FAQ answer or a HOWTO, put it in the Cookbook. Fork the Cookbook on Github, make your changes, and submit a pull request. See the [Contributing](http://docs.pylonsproject.org/en/latest/community/contributing.html) page re copyright and license. All Cookbook material will be considered for incorporation into the official docs at a later date, if it's sufficiently relevant and correct.
 
-If you have an external article you'd like to incorporate into the Cookbook and you don't have time to do it now, or you have an idea for one but insufficient time or expertise to write it now, list it in the TODO section of the Cookbook.
+If you have an external article you'd like to incorporate into the Cookbook and you don't have time to do it now, or if you have an idea for one but insufficient time or expertise to write it, list it in the TODO section of the Cookbook.
 
 If you have a hands-on tutorial (generally, a step-by-step guide for building an application), put it in the Pyramid Tutorials.
 
