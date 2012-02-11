@@ -38,3 +38,5 @@ If you have a piece that's neither a HOWTO or a tutorial, for instance how your 
 _Users: what would you like to see in the Pyramid documentation? List short things here. For long things, create a separate wiki page and link it here._
 
 A central list of Pyramid extensions. Include a short description, and mention how well it's supported or widely used.
+
+A central list of third party scaffolds for Pyramid. Include description of components (SQLAlchemy, Mako etc) and link to depositories.
