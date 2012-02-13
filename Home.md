@@ -2,6 +2,16 @@ Welcome to the pyramid wiki!
 
 # Collaborative projects
 
+## Documentation
+
+[[Documentation Roadmap]]: What's happening in Pyramid documentation development
+
+[[Documentationoverhaul]]: Ideas for overhauling the Pyramid manual
+
+[[Readthedocs support]]: Pylons Project documentation is now published on [ReadTheDocs](http://readthedocs.org/)
+
+## Other
+
 [[Python 3 Porting]]: Porting Pyramid to Python 3
 
 [[Pyramid 2 Brainstorm]]: Ideas for Pyramid 2
