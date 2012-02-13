@@ -15,7 +15,7 @@ _None yet._
 
 # In-progress and planned changes
 
-The Pylons Project is raising $5000 to fund an overhaul of the manual. Graham Higgens will do the writing. Contact Chris McDonough if you can contribute some money. The general plan is to shrink the manual's size and make it more user-friendly. The most advanced-level content will be moved to another manual or documents.
+The Pylons Project is raising $5000 to fund an overhaul of the manual. Graham Higgins will do the writing. Contact Chris McDonough if you can contribute some money. The general plan is to shrink the manual's size and make it more user-friendly. The most advanced-level content will be moved to another manual or documents.  A first cut at the types of changes we'd like to make are in [[DocumentationOverhaul]].
 
 Mike Orr is writing a "Pyramid for Pylons Users" guide for the Cookbook, and will restructure the Cookbook into topic-sections. 
 
