@@ -5,6 +5,9 @@
   a very minimal application configured imperatively.  Instead we should use
   a less minimal application configured using decorators.
 
+     (MO: Please keep the hello app somewhere because the Pyramid/Pylons 
+     guide refers to it as an example of a minimal app.)
+
 - Follow up quick start app with a tutorial that goes into more detail.  It
   can be the URL Dispatch wiki tutorial.
 
@@ -24,6 +27,10 @@
   templates.  A better way to do it might be to defer introducing renderers
   and templates and combine the views and view configuration chapters into a
   single chapter that comes before them.
+
+      (MO: +1 but do show a quick example-in-passing with a forward reference
+      to the renderer and templates chapters, so that users don't get the
+      idea that the minimal usage is the most common usage.)
 
 - Add a chapter to the "advanced" section about defining and using custom
   event types (e.g. maybe move "Using Events" to the advanced section and add
