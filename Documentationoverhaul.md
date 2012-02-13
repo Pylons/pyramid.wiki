@@ -57,6 +57,8 @@
 
 - Put Security chapter in the Advanced section.
 
+- Add examples of creating concrete authentication policy and authorization policy to Security chapter.
+
 - Put "Combining Traversal and URL Dispatch" into the advanced section.
 
 - Move "Using Hooks" nearer to beginning and make more understandable.
