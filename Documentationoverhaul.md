@@ -53,6 +53,13 @@
 - Describe paste ini files in more detail, especially the "why" of them, and
   how they integrate with an application.
 
+- Describe the whys and wherefores of the default scaffolding rendering, including
+  the fact that it's a Python "distribution", which requires a discussion of setuptools.
+
+- Redocument setuptools in context.  I don't see another option.
+
+- Steal content from the Pylons docs where appropriate.
+
 - Describe deployment strategies in a more concrete manner.  For example,
   describe deploying with waitress, then describe deploying with gunicorn,
   then with mod_wsgi.
