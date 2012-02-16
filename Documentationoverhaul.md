@@ -53,7 +53,7 @@
 - Describe paste ini files in more detail, especially the "why" of them, and
   how they integrate with an application.
 
-- Describe the whys and wherefores of the default scaffolding rendering, including
+- Describe the whys and wherefores of the "starter" scaffold, including
   the fact that it's a Python "distribution", which requires a discussion of setuptools.
 
 - Redocument setuptools in context.  I don't see another option.
