@@ -97,3 +97,5 @@
 - Assume decorator-based view configuration throughout, put imperative
   view configuration into advanced section.
 
+- The only code snippet with view classes containing multiple methods seems
+  to be in the view configuration page, in the view_defaults class decorator section.
