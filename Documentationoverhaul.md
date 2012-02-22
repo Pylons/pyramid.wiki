@@ -102,3 +102,6 @@
 
 - Random: it'd be useful to show folks how to stitch applications together using 
   config.include(.., route_prefix='/foo') in a more handholdy way.
+
+- Random: register a notfound view in tutorials, as an example.
+
