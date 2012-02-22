@@ -99,3 +99,6 @@
 
 - The only code snippet with view classes containing multiple methods seems
   to be in the view configuration page, in the view_defaults class decorator section.
+
+- Random: it'd be useful to show folks how to stitch applications together using 
+  config.include(.., route_prefix='/foo') in a more handholdy way.
