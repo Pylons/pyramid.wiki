@@ -34,3 +34,9 @@
 - pycco style tutorial
 - refactor zilch (use debugtoolbar exc collecting instead of weberror), and more flexible storage/result interface, more 'deployable-ready' with pyramid apps
 - extensible pyramid dashboard app for apps needing an admin UI (error reporters, cache viewers, job runners, etc.)
+
+## Real-time web tasks
+- Unit tests to pyramid_socketio
+- Selenium tests for the pyramid_socketio demos
+- Tutorials and Screencasts with pyramid_socketio
+- Get documentation for pyramid_socketio on readthedocs
