@@ -10,7 +10,7 @@ Welcome to the pyramid wiki!
 
 [[Readthedocs support]]: Pylons Project documentation is now published on [ReadTheDocs](http://readthedocs.org/)
 
-## Sprint Organizatoin
+## Sprint Organization
 
 [[PyCon 2012]]: Who's working on what at the PyCon 2012 Sprints
 
