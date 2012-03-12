@@ -37,7 +37,6 @@
 - generate colander/deform schemas from sqlalchemy models (admin interface)
 - colander/deform bug fixing and release
 - debugtoolbar bug fixing
-- allow restrictions by IP range (instead of address) in debug toolbar
  
 ## Real-time web tasks
 - Unit tests to pyramid_socketio
