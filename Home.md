@@ -14,6 +14,8 @@ Welcome to the pyramid wiki!
 
 [[PyCon 2012]]: Who's working on what at the PyCon 2012 Sprints
 
+[[Sprint Ideas]]: Ideas for pending conference sprints
+
 ## Other
 
 [[Python 3 Porting]]: Porting Pyramid to Python 3
