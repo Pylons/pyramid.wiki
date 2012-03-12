@@ -72,6 +72,7 @@ Cookbook Improvements
 ---------------------
 
 - Mike Orr
+- Chris Lambacher (windows deployment)
 
 Chameleon/Mako Separation
 -------------------------
