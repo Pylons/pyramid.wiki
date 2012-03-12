@@ -2,7 +2,6 @@
 
 ## "All Hands" Tasks (good for beginners)
 
-- port pyramid_mailer so it runs on python 3 too.
 - port pyramid_handlers to Python 3.
 - port Lingua to run also on Python 3: https://github.com/wichert/lingua
 - Create a site which showcases existing Pyramid/Pylons-powered websites.
@@ -20,6 +19,7 @@
 
 ## Focused tasks (require specific knowledge or context)
 
+- port pyramid_mailer so it runs on python 3 too.
 - Add pyramid_simpleform-like capabilities to Deform.
 - X-platform (Win/UNIX/py2/py3/pypy) session storage
 - Make it easier to debug i18n problems
