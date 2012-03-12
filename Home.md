@@ -10,6 +10,10 @@ Welcome to the pyramid wiki!
 
 [[Readthedocs support]]: Pylons Project documentation is now published on [ReadTheDocs](http://readthedocs.org/)
 
+## Sprint Organizatoin
+
+[[PyCon 2012]]: Who's working on what at the PyCon 2012 Sprints
+
 ## Other
 
 [[Python 3 Porting]]: Porting Pyramid to Python 3
