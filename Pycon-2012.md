@@ -1,7 +1,9 @@
 ## Sprint
 
-Enabling
---------
+Visit the #pyramid channel on Freenode IRC to collaborate.
+
+Leading/Enabling (see one of these folks if you need help)
+----------------------------------------------------------
 
 - Chris McDonough
 
