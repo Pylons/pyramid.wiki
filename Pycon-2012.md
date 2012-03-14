@@ -27,6 +27,8 @@ Tutorial walkthrough
 
 - Nate
 
+- Steve Piercy ( stevepiercy in #pyramid )
+
 pserve unit tests
 -----------------
 
