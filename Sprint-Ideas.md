@@ -19,7 +19,6 @@
 
 ## Focused tasks (require specific knowledge or context)
 
-- port pyramid_mailer so it runs on python 3 too: @rpatterson
 - Add pyramid_simpleform-like capabilities to Deform.
 - X-platform (Win/UNIX/py2/py3/pypy) session storage
 - Make it easier to debug i18n problems
