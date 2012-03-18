@@ -16,9 +16,9 @@ Now you create it like so (scaffolding names and flags have also changed):
 
     pcreate -s starter foo
 
-We've replaced use of the Paste httpserver with the wsgiref server in the scaffolds, so once you create a project from a scaffold, its "development.ini" will have the following line:
+We've replaced use of the Paste httpserver with a new "waitress" server in the scaffolds, so once you create a project from a scaffold, its "development.ini" will have the following line:
 
-    use = egg:pyramid#wsgref
+    use = egg:waitress#main
 
 Instead of:
 
@@ -83,9 +83,4 @@ Related Zope package info: [[http://permalink.gmane.org/gmane.comp.web.zope.deve
 - Unrelated to porting but may want to take the opportunity to do it anyway; put Chameleon and Mako bindings
   into separately installable packages and have scaffolding rely on them instead of the core.
 
-- Figure out which default WSGI server to use instead of `wsgiref`.  The cherrypy server would be great
-  but it lacks tests independent of the CherryPy framework and it's not distributed separately from the
-  rest of the CherryPy framework.  If we go with wsgiref, we lose the ability to advise people to put their
-  apps straight into production behind a proxy, as we used to with paste.httpserver; wsgiref makes no performance
-  or security claims (except against).
 
