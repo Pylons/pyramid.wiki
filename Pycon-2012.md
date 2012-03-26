@@ -32,7 +32,7 @@ Tutorial walkthrough
 pserve unit tests
 -----------------
 
-- Diana Clark
+- Diana Clarke
 
 Appengine
 ---------
