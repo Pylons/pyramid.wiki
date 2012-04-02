@@ -1,4 +1,4 @@
-# Sprint Ideas
+# Google Summer of Code 2012 Ideas
 
 ## "All Hands" Tasks (good for beginners)
 
