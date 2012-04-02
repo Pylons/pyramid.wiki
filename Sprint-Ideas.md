@@ -2,7 +2,6 @@
 
 ## "All Hands" Tasks (good for beginners)
 
-- port pyramid_handlers to Python 3.
 - port Lingua to run also on Python 3: https://github.com/wichert/lingua
 - Create a site which showcases existing Pyramid/Pylons-powered websites.
 - Change licenses for all Pylons projects to 2-clause BSD or MIT equivalent (from RPL)
@@ -24,17 +23,15 @@
 - Make it easier to debug i18n problems
 - Fix tox to cope with the ability to test distributions that have namespace package dependencies (e..g.
   "transaction").
-- Better "pserve" unit tests
 - allow better extension support for debugtoolbar
 - web-enabled interactive debugger ala pdb as toolbar extension (pie in sky) 
 - pretty up debugger toolbar
 - add warning messages to old versions of documentation and link to latest release
-- factor mako and chameleon templating bindings into external packages.
+- factor mako and chameleon templating bindings into external packages (Carlos and Reed did some of this at PyCon 2012).
 - pycco style tutorial
 - refactor zilch (use debugtoolbar exc collecting instead of weberror), and more flexible storage/result interface, more 'deployable-ready' with pyramid apps
 - extensible pyramid dashboard app for apps needing an admin UI (error reporters, cache viewers, job runners, etc.)
 - generate colander/deform schemas from sqlalchemy models (admin interface) https://github.com/Themanwithoutaplan/pyramid_debugtoolbar/wiki/Generate-colander-deform-schemas-from-sqlalchemy-models-(admin-interface)
-- colander/deform bug fixing and release
 - debugtoolbar bug fixing
  
 ## Real-time web tasks
