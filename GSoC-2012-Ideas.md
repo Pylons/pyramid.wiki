@@ -31,6 +31,7 @@
 - extensible pyramid dashboard app for apps needing an admin UI (error reporters, cache viewers, job runners, etc.)
 - generate colander/deform schemas from sqlalchemy models (admin interface) https://github.com/Themanwithoutaplan/pyramid_debugtoolbar/wiki/Generate-colander-deform-schemas-from-sqlalchemy-models-(admin-interface)
 - debugtoolbar bug fixing
+- monitor ajax requests through debugtoolbar
  
 ## Real-time web tasks
 - Refactor pyramid_socketio to work with the latest gevent-socketio
