@@ -9,7 +9,7 @@
 - Pyramid tutorial screencast
 - Do a tutorial walk-thru and identify hard to follow parts and make fixes
 - Add better docs about how Python packages relate to Python modules.
-- SEO optimization for Pyramid docs
+- SEO for Pyramid docs
 - Content population for http://pyramid.opencomparison.org/
 - some kind of interactive shell for pyramid kinda like http://try.redis-db.com/
 - Figure out how to test Pyramid on Google App Engine beta (2.7)
