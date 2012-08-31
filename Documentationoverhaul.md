@@ -106,3 +106,5 @@
 - Random: register a notfound view in tutorials, as an example.
 
 - Random: show users how to make a stackable decorators for view callables. For an example, a @login_required decorator (if user is unauthenticated, redirect to login page or raise 401)
+
+- Add descriptions of typical usage patterns for specific functionality in a catalog or Wiki like format, to lower the threshold for new (and advanced) users
