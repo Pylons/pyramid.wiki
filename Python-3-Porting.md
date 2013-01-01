@@ -1,10 +1,10 @@
-The Pyramid master branch runs on Python 3.2 (as of September 25, 2011).  The result will eventually be released as Pyramid 1.3.X.  Thanks to Joe Dallago and Joel Bohman, our GSOC 2011 students who helped with porting efforts.
+The Pyramid master branch runs on Python 3.2 (as of September 25, 2011).  The result has since been released as Pyramid 1.3.x.  Thanks to Joe Dallago and Joel Bohman, our GSOC 2011 students who helped with porting efforts.
 
 Pyramid's Python 3 compatibility does not require a "translation" (via 2to3 or 3to2) but instead uses a single codebase that runs under 2 and 3.  Python 3 compatible releases of all core and most scaffolding dependencies have been made to PyPI.
 
 # Version compatibility constraints
 
-Pyramid 1.3 will run under Python 2.6, 2.7, and 3.2.  It will no longer support Python 2.5 in any form, and does not support any version of Python 3.0 or 3.1.
+Pyramid 1.3+ runs under Python 2.6, 2.7, and 3.2.  It will no longer support Python 2.5 in any form, and does not support any version of Python 3.0 or 3.1.
 
 # Disused dependencies
 
