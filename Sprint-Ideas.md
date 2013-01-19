@@ -15,6 +15,7 @@
 - content population for http://pyramid.opencomparison.org/
 - some kind of interactive shell for pyramid kinda like http://try.redis-db.com/
 - Figure out how to test Pyramid on Google App Engine beta (2.7)
+- Tutorial or cookbook recipe for how to work with Pyramid in PyCharm
 
 ## Focused tasks (require specific knowledge or context)
 
