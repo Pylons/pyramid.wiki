@@ -33,7 +33,6 @@
 - extensible pyramid dashboard app for apps needing an admin UI (error reporters, cache viewers, job runners, etc.)
 - generate colander/deform schemas from sqlalchemy models (admin interface) https://github.com/Themanwithoutaplan/pyramid_debugtoolbar/wiki/Generate-colander-deform-schemas-from-sqlalchemy-models-(admin-interface)
 - debugtoolbar bug fixing
-- refactor beaker to remove the crappy container implementation and use dogpile instead. Implement dogpile extensions for back-end specific locking to replace the horrible back-end container stuff.
  
 ## Real-time web tasks
 - Unit tests to pyramid_socketio
