@@ -3,10 +3,7 @@ This page discusses planned and potential revisions to the Pyramid documentation
 
 # Reference
 
-* [Pyramid docs "latest"](http://docs.pylonsproject.org/projects/pyramid/en/latest/) (last alpha)
-* [Pyramid docs 1.3](http://docs.pylonsproject.org/projects/pyramid/en/1.3-branch/) (development)
-* [Pyramid Cookbook](http://docs.pylonsproject.org/projects/pyramid_cookbook/en/latest/) (user-contributed FAQs, HOWTOs, misc)
-* [Pyramid Tutorials](http://docs.pylonsproject.org/projects/pyramid_tutorials/en/latest/) (user-contributed hands-on tutorials)
+* [Pyramid docs](http://docs.pylonsproject.org/en/latest/docs/pyramid.html#main-documentation)
 * [Pylons Project docs](http://docs.pylonsproject.org/en/latest/index.html) (top-level switchboard page)
 
 # Recent changes
