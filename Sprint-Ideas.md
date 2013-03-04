@@ -15,7 +15,7 @@
 - content population for http://pyramid.opencomparison.org/
 - some kind of interactive shell for pyramid kinda like http://try.redis-db.com/
 - Figure out how to test Pyramid on Google App Engine beta (2.7)
-- Tutorial or cookbook recipe for how to work with Pyramid in PyCharm
+- Tutorial or cookbook recipe for how to work with [Pyramid in PyCharm](http://youtrack.jetbrains.com/issue/PY-2329)
 - Create docs for people coming from web framework X and presenting them which tools are closer to what they already know.
 
 ## Focused tasks (require specific knowledge or context)
