@@ -38,10 +38,6 @@
 - work on Substance D application server (https://github.com/Pylons/substanced)
  
 ## Real-time web tasks
-- Unit tests to pyramid_socketio
-- Unit tests to gevent-socketio
-- Port gevent-socketio to Socket.IO protocol v0.8+
-  - Implement namespacing, and authentication per namespace, with a good object model.
-- Selenium tests for the pyramid_socketio demos
-- Tutorials and Screencasts with pyramid_socketio
-- Get documentation for pyramid_socketio on readthedocs
+- Unit tests for gevent-socketio
+- Selenium tests for the gevent-socketio demos
+- Tutorials and Screencasts with gevent-socketio + pyramid
