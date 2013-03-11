@@ -36,6 +36,7 @@
 - debugtoolbar bug fixing
 - refactor beaker to remove the crappy container implementation and use dogpile instead. Implement dogpile extensions for back-end specific locking to replace the horrible back-end container stuff.
 - work on Substance D application server (https://github.com/Pylons/substanced)
+- Come up with formalized (think "math-formalized", not "IEEE-formalized") description of how Pyramid view lookup works so we can figure out how to speed it up
  
 ## Real-time web tasks
 - Unit tests for gevent-socketio
