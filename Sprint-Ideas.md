@@ -14,7 +14,7 @@
 - SEO optimization for Pyramid docs
 - content population for http://pyramid.opencomparison.org/
 - some kind of interactive shell for pyramid kinda like http://try.redis-db.com/
-- Figure out how to test Pyramid on Google App Engine beta (2.7)
+- Figure out how to test Pyramid on Google App Engine beta (2.7) (@rpatterson)
 - Tutorial or cookbook recipe for how to work with [Pyramid in PyCharm](http://youtrack.jetbrains.com/issue/PY-2329)
 - Create docs for people coming from web framework X and presenting them which tools are closer to what they already know.
 
@@ -23,7 +23,7 @@
 - X-platform (Win/UNIX/py2/py3/pypy) session storage
 - Make it easier to debug i18n problems
 - Fix tox to cope with the ability to test distributions that have namespace package dependencies (e..g.
-  "transaction").
+  "transaction").  (@rpatterson)
 - allow better extension support for debugtoolbar
 - web-enabled interactive debugger ala pdb as toolbar extension (pie in sky) 
 - pretty up debugger toolbar
