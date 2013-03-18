@@ -29,8 +29,6 @@
 - pretty up debugger toolbar
 - add warning messages to old versions of documentation and link to latest release
 - factor mako and chameleon templating bindings into external packages (Carlos and Reed did some of this at PyCon 2012).
-- pycco style tutorial
-- refactor zilch (use debugtoolbar exc collecting instead of weberror), and more flexible storage/result interface, more 'deployable-ready' with pyramid apps
 - extensible pyramid dashboard app for apps needing an admin UI (error reporters, cache viewers, job runners, etc.)
 - generate colander/deform schemas from sqlalchemy models (admin interface) https://github.com/Themanwithoutaplan/pyramid_debugtoolbar/wiki/Generate-colander-deform-schemas-from-sqlalchemy-models-(admin-interface)
 - debugtoolbar bug fixing
