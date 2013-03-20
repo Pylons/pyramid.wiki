@@ -13,12 +13,12 @@
 - Add better docs about how Python packages relate to Python modules.
 - SEO optimization for Pyramid docs
 - content population for http://pyramid.opencomparison.org/
-- some kind of interactive shell for pyramid kinda like http://try.redis-db.com/
 - Tutorial or cookbook recipe for how to work with [Pyramid in PyCharm](http://youtrack.jetbrains.com/issue/PY-2329)
 - Create docs for people coming from web framework X and presenting them which tools are closer to what they already know.
 
 ## Focused tasks (require specific knowledge or context)
 
+- General bugfixing of all Pylons Project packages: https://github.com/organizations/Pylons/dashboard/issues/repos?direction=desc&sort=created&state=open
 - X-platform (Win/UNIX/py2/py3/pypy) session storage
 - Make it easier to debug i18n problems
 - Fix tox to cope with the ability to test distributions that have namespace package dependencies (e..g.
@@ -28,15 +28,8 @@
 - pretty up debugger toolbar
 - add warning messages to old versions of documentation and link to latest release
 - factor mako and chameleon templating bindings into external packages (Carlos and Reed did some of this at PyCon 2012).
-- extensible pyramid dashboard app for apps needing an admin UI (error reporters, cache viewers, job runners, etc.)
 - generate colander/deform schemas from sqlalchemy models (admin interface) https://github.com/Themanwithoutaplan/pyramid_debugtoolbar/wiki/Generate-colander-deform-schemas-from-sqlalchemy-models-(admin-interface)
-- debugtoolbar bug fixing
 - refactor beaker to remove the crappy container implementation and use dogpile instead. Implement dogpile extensions for back-end specific locking to replace the horrible back-end container stuff.
 - work on Substance D application server (https://github.com/Pylons/substanced)
 - Come up with formalized (think "math-formalized", not "IEEE-formalized") description of how Pyramid view lookup works so we can figure out how to speed it up
 - Figure out how to speed up route matching
- 
-## Real-time web tasks
-- Unit tests for gevent-socketio
-- Selenium tests for the gevent-socketio demos
-- Tutorials and Screencasts with gevent-socketio + pyramid
