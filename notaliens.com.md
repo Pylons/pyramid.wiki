@@ -1,3 +1,5 @@
+NotAliens.com community site
+
 People
 ===========
 An app used to manage Pyramid developer profiles and if they are looking for work.
