@@ -2,6 +2,8 @@ Welcome to the pyramid wiki!
 
 # Collaborative projects
 
+[[Chris McDonough to join Django and Alex Gaynor to join Pyramid]] Chris McDonough to join Django and Alex Gaynor to join Pyramid
+
 ## Documentation
 
 [[Documentation Roadmap]]: What's happening in Pyramid documentation development
