@@ -2,7 +2,7 @@ Welcome to the pyramid wiki!
 
 # Collaborative projects
 
-[[Chris McDonough to join Django and Alex Gaynor to join Pyramid]] Chris McDonough to join Django and Alex Gaynor to join Pyramid
+[[Pyramid and Django leadership swap]] Chris McDonough to join Django and Alex Gaynor to join Pyramid
 
 ## Documentation
 
