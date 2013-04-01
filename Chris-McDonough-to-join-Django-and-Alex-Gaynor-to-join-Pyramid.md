@@ -9,6 +9,7 @@ This all really started at last DjangoCon with Chris being gracious invited to s
 To avoid confusion it was decided that Alex will now be a core lead of the Pylons project and Chris will in turn join the core Django team. First pass was done at PyCon 2013 with Alex volunteering at the Pyramid booth at PyCon :) ... and he did an awesome job!
 
 ![Alex Gaynor at Pyramid Booth](http://i.imgur.com/Ij5AmLe.jpg)
+![Django Chris McDonough](http://t.co/lqxIaD5j18)
 
 We hope you will give Alex a warm welcome. Twitter: @Alex_Gaynor
 
