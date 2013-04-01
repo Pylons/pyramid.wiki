@@ -10,7 +10,7 @@ To avoid confusion it was decided that Alex will now be a core lead of the Pylon
 
 ![Alex Gaynor at Pyramid Booth](http://i.imgur.com/Ij5AmLe.jpg)
 
-We sincerely hope you will give Alex a greate welcome,
+We sincerely hope you will give Alex a warm welcome,
 
 Sincerely,
 
