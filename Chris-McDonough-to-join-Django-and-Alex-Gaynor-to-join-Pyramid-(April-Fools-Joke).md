@@ -1,3 +1,5 @@
+# THIS WAS A 2013 APRIL FOOLS JOKE
+
 Django and Pyramid Communities,
 
 I'd like to announce yet another outcome of PyCon. More cooperation.
