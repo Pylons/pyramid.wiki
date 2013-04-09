@@ -23,3 +23,7 @@ A community web site for Pyramid, comprised of 3 sections:
 
 * https://github.com/Pylons/pyramid/issues?state=open
 * https://github.com/Pylons/pyramid/blob/master/TODO.txt
+
+## Substance D 
+
+* https://github.com/Pylons/substanced/blob/master/TODO.txt
