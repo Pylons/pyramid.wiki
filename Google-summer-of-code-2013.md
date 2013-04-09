@@ -18,3 +18,8 @@ A community web site for Pyramid, comprised of 3 sections:
 
 * Create a way to generate colander schemas from SQLAlchemy models
 * Build an admin like interface similar to Django Admin based off of colander + sqlalchemy
+
+## Pyramid
+
+* https://github.com/Pylons/pyramid/issues?state=open
+* https://github.com/Pylons/pyramid/blob/master/TODO.txt
