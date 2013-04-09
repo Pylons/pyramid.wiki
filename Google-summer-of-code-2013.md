@@ -13,3 +13,8 @@ A community web site for Pyramid, comprised of 3 sections:
 * Add better extension support for debugtoolbar
 * web-enabled interactive debugger ala pdb as toolbar extension
 * Overall cleanup of debugger toolbar (Make it so doesn't embed itself into the site HTML)
+
+## SQLAlchemy -> Colander
+
+* Create a way to generate colander schemas from SQLAlchemy models
+* Build an admin like interface similar to Django Admin based off of colander + sqlalchemy
