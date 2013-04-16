@@ -19,6 +19,11 @@ A community web site for Pyramid, comprised of 3 sections:
 * Create a way to generate colander schemas from SQLAlchemy models
 * Build an admin like interface similar to Django Admin based off of colander + sqlalchemy
 
+## Merge deform_bootstrap and deform
+
+* http://docs.pylonsproject.org/projects/deform/en/latest/
+* https://github.com/Kotti/deform_bootstrap
+
 ## Pyramid
 
 * https://github.com/Pylons/pyramid/issues?state=open
