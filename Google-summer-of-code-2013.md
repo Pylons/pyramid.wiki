@@ -32,3 +32,7 @@ A community web site for Pyramid, comprised of 3 sections:
 ## Substance D 
 
 * https://github.com/Pylons/substanced/blob/master/TODO.txt
+
+## Webtest
+
+* HTML5 support
