@@ -2,6 +2,8 @@
 
 ## Sprint Topics
 
+Feel free to add topics you want to bring with you! Please add yourself to a topic you are interested in to work on.
+
 ### Fix pyramid [bugs](https://github.com/Pylons/pyramid/issues?page=1&state=open)
 
 ### Work on [substanced](https://github.com/Pylons/substanced)
