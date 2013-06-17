@@ -14,7 +14,7 @@ Welcome to the pyramid wiki!
 
 ## Sprint Organization
 
-[[PyCon 2012]]: Who's working on what at the PyCon 2012 Sprints
+[[Pyramid Summer Sprint DE August 2013]]: Organization of the Pyramid Sprint in Halle/Germany August 2013
 
 [[Sprint Ideas]]: Ideas for pending conference sprints
 
@@ -28,6 +28,6 @@ Welcome to the pyramid wiki!
 
 [[BOF Ideas]]: Ideas for pending conference birds-of-a-feather sessions
 
-[[PyCon 2012]]: PyCon 2012 Planning
+[[PyCon 2012]]: PyCon 2012 Sprint Planning
 
 [[Readthedocs-support]]: Read The Docs Support
