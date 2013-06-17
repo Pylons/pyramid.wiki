@@ -1,5 +1,10 @@
 # Pyramid Summer Sprint
 
+* August 15th-17th
+* Location: [gocept](https://www.gocept.com) headquarters, Forsterstraße 29, Halle (Saale), Germany
+* [Map with Hotels/Hostels, public transport, etc.](http://goo.gl/maps/eulU9)
+* Questions? [mail@gocept.com](mailto:mail@gocept.com) will help you!
+
 ## Sprint Topics
 
 Feel free to add topics you want to bring with you! Please add yourself to a topic you are interested in to work on.
@@ -7,13 +12,6 @@ Feel free to add topics you want to bring with you! Please add yourself to a top
 ### Fix pyramid [bugs](https://github.com/Pylons/pyramid/issues?page=1&state=open)
 
 ### Work on [substanced](https://github.com/Pylons/substanced)
-
-## Meta
-
-* August 15th-17th
-* Location: [gocept](https://www.gocept.com) headquarters, Forsterstraße 29, Halle (Saale), Germany
-* [Map with Hotels/Hostels, public transport, etc.](http://goo.gl/maps/eulU9)
-* Questions? [mail@gocept.com](mailto:mail@gocept.com) will help you!
 
 ## Schedule
 
