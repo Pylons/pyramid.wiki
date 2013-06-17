@@ -5,6 +5,8 @@
 * [Map with Hotels/Hostels, public transport, etc.](http://goo.gl/maps/eulU9)
 * Questions? [mail@gocept.com](mailto:mail@gocept.com) will help you!
 
+* Want to attend? Register on [lanryd](http://lanyrd.com/2013/pysprints-pyramid/)!
+
 ## Sprint Topics
 
 Feel free to add topics you want to bring with you! Please add yourself to a topic you are interested in to work on.
