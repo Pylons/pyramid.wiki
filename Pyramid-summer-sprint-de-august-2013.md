@@ -1,0 +1,32 @@
+# Pyramid Summer Sprint
+
+## Sprint Topics
+
+### Fix pyramid Bugs
+
+### Work on [substanced](https://github.com/Pylons/substanced)
+
+## Meta
+
+* August 15th-17th
+* Location: [gocept](https://www.gocept.com) headquarters, Forsterstraße 29, Halle (Saale), Germany
+
+## Schedule
+
+### Thursday, 15th
+
+ * 10:00 CEST – Sprint starts
+ * 18:00 CEST – BBQ
+
+### Friday, 16th
+
+ * 09:00 CEST – Sprint starts
+
+### Saturday, 17th
+
+ * 09:00 CEST – Sprint starts
+ * 16:00 CEST – gocept Summerparty
+
+### Sunday, 18th
+
+ * Hangover, Brunch, Departure.
