@@ -2,7 +2,7 @@
 
 ## Sprint Topics
 
-### Fix pyramid Bugs
+### Fix pyramid [bugs](https://github.com/Pylons/pyramid/issues?page=1&state=open)
 
 ### Work on [substanced](https://github.com/Pylons/substanced)
 
