@@ -11,6 +11,7 @@
 * August 15th-17th
 * Location: [gocept](https://www.gocept.com) headquarters, Forsterstraße 29, Halle (Saale), Germany
 * [Map with Hotels/Hostels, public transport, etc.](http://goo.gl/maps/eulU9)
+* Questions? [mail@gocept.com](mailto:mail@gocept.com) will help you!
 
 ## Schedule
 
