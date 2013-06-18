@@ -14,7 +14,7 @@ Welcome to the pyramid wiki!
 
 ## Sprint Organization
 
-[[Pyramid Summer Sprint DE August 2013]]: Organization of the Pyramid Sprint in Halle/Germany August 2013
+[[Pyramid Summer Sprint in Halle (DE) August 2013]]: Organization of the Pyramid Sprint in Halle/Germany August 2013
 
 [[Sprint Ideas]]: Ideas for pending conference sprints
 
