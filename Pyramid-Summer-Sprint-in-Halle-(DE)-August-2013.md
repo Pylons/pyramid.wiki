@@ -5,7 +5,7 @@
 * [Map with Hotels/Hostels, public transport, etc.](http://goo.gl/maps/eulU9) - We recommend the "Hotel am Wasserturm" but any of the others are fine, too.
 * Questions? [mail@gocept.com](mailto:mail@gocept.com) will help you!
 
-* Want to attend? Register on [lanryd](http://lanyrd.com/2013/pysprints-pyramid/)!
+* Want to attend? Register on [Lanyrd](http://lanyrd.com/2013/pysprints-pyramid/)!
 
 ## Sprint Topics
 
