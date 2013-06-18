@@ -1,7 +1,7 @@
 # Pyramid Summer Sprint in Halle, Germany, August 2013
 
 * August 15th-17th 2013
-* Location: [gocept](https://www.gocept.com) headquarters, Forsterstraße 29, Halle (Saale), Germany
+* Location: [gocept](http://www.gocept.com) headquarters, Forsterstraße 29, Halle (Saale), Germany
 * [Map with Hotels/Hostels, public transport, etc.](http://goo.gl/maps/eulU9) - We recommend the "Hotel am Wasserturm" but any of the others are fine, too.
 * Questions? [mail@gocept.com](mailto:mail@gocept.com) will help you!
 
