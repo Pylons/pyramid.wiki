@@ -70,7 +70,7 @@ Using "pserve" and "pcreate" will work under both Python 2 and Python 3.   The i
 * zope.configuration (removed core dependency on this in Pyramid 1.2a5+; still dep'ed on by pyramid_zcml)
 * zope.i18nmessageid (transitive dep of zope.configuration; removed z.config dep in Pyramid 1.2a5+)
 * zope.schema (transitive dep of zope.configuration; removed z.config dep in Pyramid 1.2a5+)
-* zope.event (transitive dep of zope.component, removed zope.component dep in Pyramid 1.3)
+* zope.event (transitive dep of zope.component and zope.schema, removed zope.component dep in Pyramid 1.3)
 
 Related Zope package info: [[http://permalink.gmane.org/gmane.comp.web.zope.devel/26373]]
 
