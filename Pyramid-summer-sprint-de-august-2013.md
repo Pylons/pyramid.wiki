@@ -1,19 +1,23 @@
-# Pyramid Summer Sprint
+# Pyramid Summer Sprint in Halle, Germany, August 2013
 
-* August 15th-17th
+* August 15th-17th 2013
 * Location: [gocept](https://www.gocept.com) headquarters, Forsterstraße 29, Halle (Saale), Germany
-* [Map with Hotels/Hostels, public transport, etc.](http://goo.gl/maps/eulU9)
+* [Map with Hotels/Hostels, public transport, etc.](http://goo.gl/maps/eulU9) - We recommend the "Hotel am Wasserturm" but any of the others are fine, too.
 * Questions? [mail@gocept.com](mailto:mail@gocept.com) will help you!
 
 * Want to attend? Register on [lanryd](http://lanyrd.com/2013/pysprints-pyramid/)!
 
 ## Sprint Topics
 
-Feel free to add topics you want to bring with you! Please add yourself to a topic you are interested in to work on.
+Feel free to add your own topics! If you plan on helping with an existing topic, please add yourself below.
 
 ### Fix pyramid [bugs](https://github.com/Pylons/pyramid/issues?page=1&state=open)
 
 ### Work on [substanced](https://github.com/Pylons/substanced)
+
+### Gather and document deployment best practices for Pyramid applications
+
+* Christian "Theuni" Theune
 
 ## Schedule
 
@@ -25,12 +29,14 @@ Feel free to add topics you want to bring with you! Please add yourself to a top
 ### Friday, 16th
 
  * 09:00 CEST – Sprint starts
+ * Evening - TBD
 
 ### Saturday, 17th
 
  * 09:00 CEST – Sprint starts
- * 16:00 CEST – gocept Summerparty
+ * 16:00 CEST – gocept summer garden party
 
 ### Sunday, 18th
 
- * Hangover, Brunch, Departure.
+ * "Family day"
+ * Join us for a relaxed after-sprint and after-party in our garden. Get some breakfast, coffee, and say "bye" to everyone.
