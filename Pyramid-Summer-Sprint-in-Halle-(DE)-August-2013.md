@@ -19,6 +19,14 @@ Feel free to add your own topics! If you plan on helping with an existing topic,
 
 * Christian "Theuni" Theune
 
+### Extract best practices for Pyramid SQLAlchemy applications into some libraries and a more advanced SQLAlchemy scaffold.
+
+* Daniel Havlik
+
+### generate colander/deform schemas from sqlalchemy models (admin interface)
+
+* Sebastian Wehrmann
+
 ## Schedule
 
 ### Thursday, 15th
