@@ -30,6 +30,7 @@ As a developer the situation isn't completely broken but quiet awkward in some p
 * Think about integrating with vagrant
 * Think about allow scripting batou's own bootstrapping to support very barren target environments
 * Think about 'pseudo hosts' to allow assigning components that live in unmanaged places
+* Think about debugging: better output, especially with dependency problems and NonConvergingWorkingSet.
 
 ### Extract best practices for Pyramid SQLAlchemy applications into some libraries and a more advanced SQLAlchemy scaffold.
 
