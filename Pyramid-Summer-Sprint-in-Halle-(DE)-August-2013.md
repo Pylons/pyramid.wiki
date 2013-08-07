@@ -42,6 +42,10 @@ As a developer the situation isn't completely broken but quiet awkward in some p
 
 * Sebastian Wehrmann
 
+### try to use legacy zope.testrunner layers with py.test to facilitate gradual migration
+
+* Thomas Lotze
+
 ## Schedule
 
 ### Thursday, 15th
