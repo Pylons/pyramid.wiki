@@ -42,9 +42,11 @@ As a developer the situation isn't completely broken but quiet awkward in some p
 
 * Sebastian Wehrmann
 
-### try to use legacy zope.testrunner layers with py.test to facilitate gradual migration
+### Try to use legacy zope.testrunner layers with py.test to facilitate gradual migration
 
 * Thomas Lotze
+
+Once this works, an interesting application would be to have flaky gocept.selenium tests be run multiple times until success or repeated failure. If it turns out that py.test and layers cannot be combined at all, some other way of having flaky selenium tests repeated might be a worthy topic for the remaining sprint time.
 
 ## Schedule
 
