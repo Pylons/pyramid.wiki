@@ -20,35 +20,35 @@ The following packages require bug triage.  Many of them have issues that are ma
 
 See http://docs.pylonsproject.org/en/latest/#contributing for general Pylons Project coding standards and idioms.
 
-pyramid (https://github.com/Pylons/pyramid/issues?page=1&state=open)
+**pyramid** (https://github.com/Pylons/pyramid/issues?page=1&state=open)
 
-substanced (https://github.com/Pylons/substanced/issues?direction=desc&sort=created&state=open)
+**substanced** (https://github.com/Pylons/substanced/issues?direction=desc&sort=created&state=open)
 
-webob (https://github.com/Pylons/webob/issues?direction=desc&sort=created&state=open)
+**webob** (https://github.com/Pylons/webob/issues?direction=desc&sort=created&state=open)
 
-pyramid_debugtoolbar (https://github.com/Pylons/pyramid_debugtoolbar/issues?direction=desc&sort=created&state=open)
+**pyramid_debugtoolbar** (https://github.com/Pylons/pyramid_debugtoolbar/issues?direction=desc&sort=created&state=open)
 
-colander (https://github.com/Pylons/colander/issues?direction=desc&sort=created&state=open)
+**colander** (https://github.com/Pylons/colander/issues?direction=desc&sort=created&state=open)
 
-deform (https://github.com/Pylons/deform/issues?state=open)
+**deform** (https://github.com/Pylons/deform/issues?state=open)
 
-pyramid_deform (https://github.com/Pylons/pyramid_deform/issues?state=open)
+**pyramid_deform** (https://github.com/Pylons/pyramid_deform/issues?state=open)
 
-waitress (https://github.com/Pylons/waitress/issues?state=open)
+**waitress** (https://github.com/Pylons/waitress/issues?state=open)
 
-pyramid_jinja2 (https://github.com/Pylons/pyramid_jinja2/issues)
+**pyramid_jinja2** (https://github.com/Pylons/pyramid_jinja2/issues)
 
-webtest (https://github.com/Pylons/webtest/issues)
+**webtest** (https://github.com/Pylons/webtest/issues)
 
-pyramid_ldap (https://github.com/Pylons/pyramid_ldap/issues?state=open)
+**pyramid_ldap** (https://github.com/Pylons/pyramid_ldap/issues?state=open)
 
-venusian (https://github.com/Pylons/venusian/issues?direction=desc&page=1&sort=created&state=open)
+**venusian** (https://github.com/Pylons/venusian/issues?direction=desc&page=1&sort=created&state=open)
 
-translationstring (https://github.com/Pylons/translationstring/issues)
+**translationstring** (https://github.com/Pylons/translationstring/issues)
 
-pyramid_handlers (https://github.com/Pylons/pyramid_handlers/issues)
+**pyramid_handlers** (https://github.com/Pylons/pyramid_handlers/issues)
 
-supervisor (https://github.com/Supervisor/supervisor/issues?state=open)
+**supervisor** (https://github.com/Supervisor/supervisor/issues?state=open)
 
 ### Managing development environments with Batou
 
