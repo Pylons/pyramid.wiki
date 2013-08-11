@@ -4,6 +4,7 @@
 * Location: [gocept](http://www.gocept.com) headquarters, Forsterstraße 29, Halle (Saale), Germany
 * [Map with Hotels/Hostels, public transport, etc.](http://goo.gl/maps/eulU9) - We recommend the "Hotel am Wasserturm" but any of the others are fine, too.
 * Questions? [mail@gocept.com](mailto:mail@gocept.com) will help you!
+* Remote?  Join the #pyramid channel on irc.freenode.net.
 
 * Want to attend? Register on [Lanyrd](http://lanyrd.com/2013/pysprints-pyramid/)!
 
