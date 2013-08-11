@@ -43,6 +43,8 @@ translationstring (https://github.com/Pylons/translationstring/issues)
 
 pyramid_handlers (https://github.com/Pylons/pyramid_handlers/issues)
 
+supervisor (https://github.com/Supervisor/supervisor/issues?state=open)
+
 ### Managing development environments with Batou
 
 * Christian "Theuni" Theune
