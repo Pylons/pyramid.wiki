@@ -87,6 +87,11 @@ We at gocept are regularly faced with the problem, that customers need a form wi
 
 Once this works, an interesting application would be to have flaky gocept.selenium tests be run multiple times until success or repeated failure. If it turns out that py.test and layers cannot be combined at all, some other way of having flaky selenium tests repeated might be a worthy topic for the remaining sprint time.
 
+### Advanced error logging / ubiquituous graphing
+
+* Christian Kauhaus
+* Wolfgang Schnerring
+
 ## Schedule
 
 ### Thursday, 15th
