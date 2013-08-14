@@ -76,11 +76,11 @@ As a developer the situation isn't completely broken but quiet awkward in some p
 
 ### generate colander/deform schemas from sqlalchemy models (admin interface)
 
-### Improve development of frontend forms (especially with a very custom layout)
+### Building forms in JavaScript
 
 * Sebastian Wehrmann
 
-We at gocept are regularly faced with the problem, that customers need a form with a very cutomized layout (more than one column, one input field wider than the other, …). Most often, CSS is not enough to get colander/deform or even formlib forms to look like customers desire. I'd like to implement a way to customize the html of a form defined with colander.Schema without loosing the benefits of validators, custom widgets, …. In a first very simple implementation I would try to define a form view with a custom template containing the skeletal structure of the form with ids for each input field, which are rendered from the form backend. Form validation could be done via AJAX/REST for each field on input and on save via normal submit.
+What are the best practices to build forms on the users client with the server being only the datastore and validation machine? I'd like to implement some use cases with jQuery, AngularJS, … and pyramid as the server component. My goal is to find out the "best" way how to implement client side forms and to extract code snippets and/or tools for reuse.
 
 ### Try to use legacy zope.testrunner layers with py.test to facilitate gradual migration
 
