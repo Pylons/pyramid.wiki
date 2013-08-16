@@ -104,7 +104,8 @@ Once this works, an interesting application would be to have flaky gocept.seleni
 ### Friday, 16th
 
  * 09:00 CEST – Sprint starts
- * Evening - TBD
+ * 18:30 CEST – city ​​tour (Meeting point: 18:00 gocept or 18:30 Marktschlösschen/Tourist information, Martkplaltz 13)
+ * 19:30 CEST – Dinner (http://www.daluca-halle.de/ reserved for «pyramid»)
 
 ### Saturday, 17th
 
