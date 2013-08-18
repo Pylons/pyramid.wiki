@@ -14,7 +14,9 @@ Welcome to the pyramid wiki!
 
 ## Sprint Organization
 
-[[Pyramid Summer Sprint|Pyramid Summer Sprint in Halle (DE) August 2013]]: Information about and coordination of the sprint in Halle (DE) August 2013
+### Pyramid/Pylons Project Summer 2013 Sprint:
+ * [[Information about and coordination of the sprint in Halle (DE) August 2013|Pyramid Summer Sprint in Halle (DE) August 2013]]
+ * [[Pyramid/Pylons Project Sprint Wrap-Up|Pyramid-PylonsProject-Sprint2013-Wrapup]]
 
 [[Sprint Ideas]]: Ideas for pending conference sprints
 
