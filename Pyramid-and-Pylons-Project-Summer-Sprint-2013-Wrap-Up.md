@@ -45,4 +45,4 @@ Led by Chris McDonough ([Agendaless](http://agendaless.com)) and Christian Theun
 
 * Developed this high level post sprint report (Gabrielle Hendryx-Parker).
 
-Overall, this sprint was a huge success and brought many highly anticipated enhancements, especially on Pylons tools. Several additional Pyramid/Pylons sprints are being scheduled, including one in Hungry at the RuPy Conference in October 2013, and at PyCon in Montreal, Canada, in 2014.
+Overall, this sprint was a huge success and brought many highly anticipated enhancements, especially on Pylons tools. Several additional Pyramid/Pylons sprints are being scheduled, including one in Hungary at the RuPy Conference in October 2013, and at PyCon in Montreal, Canada, in 2014.
