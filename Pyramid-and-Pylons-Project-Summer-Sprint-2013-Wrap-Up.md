@@ -10,7 +10,7 @@ Led by Chris McDonough ([Agendaless](http://agendaless.com)) and Christian Theun
 
 * Improved Colander to allow easy serialization of the data structures to JSON. This will allow the usage of Colander with other form libraries for example. Also fixed a variety of Colander bugs (Peter Lamut, Clayton Parker).
 
-* Worked on making JavaScript form libraries more flexible to facilitate the development of more visually appealing forms (Peter Lamut, , Sebastian Wehrmann).
+* Worked on making JavaScript form libraries more flexible to facilitate the development of more visually appealing forms (Peter Lamut, Sebastian Wehrmann).
 
 * Enhanced the Pyramid Debug Toolbar to include internationalization, and to only pop up if there is actually an exception to avoid loading it in the page and speed up development. Additionally, much of the UI JavaScript was refactored to use Twitter Bootstrap. (Andraz Brodnik, Arndt Droullier).
 
@@ -33,7 +33,7 @@ Led by Chris McDonough ([Agendaless](http://agendaless.com)) and Christian Theun
 
 * Provided several bug fixes for the application development framework Substance D (Balazs Ree, Daniel Havlik).
 
-* Made it possible to style individual Deform widgets (Martin Häcker, Robert Buchhold).
+* Made it possible to style individual Deform widgets (Martin Häcker, Robert Buchholz).
 
 * Investigated improving resource management for Deform (Balazs Ree).
 
