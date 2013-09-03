@@ -1,5 +1,3 @@
-# Pre-RuPy Conference Python Sprint in Budapest, Hungary, October 2013
-
 * Oct 8th-10th 2013 (the conference starts on the 11th)
 * Location: TBD
 * See [the RuPy conference site](http://13.rupy.eu/) for conference information.
