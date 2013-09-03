@@ -3,7 +3,7 @@
 * See [the RuPy conference site](http://13.rupy.eu/) for conference information.
 * Questions? [chrism@plope.com](mailto:chrism@plope.com) will help you!
 * Remote?  Join the #rupy channel on irc.freenode.net.
-* Want to attend? Register on [Lanyrd](hhttp://lanyrd.com/2013/pre-rupy-python-sprint-in-budapest/)!
+* Want to attend? Register on [Lanyrd](http://lanyrd.com/2013/pre-rupy-python-sprint-in-budapest/)!
 
 ## Sprint Topics
 
