@@ -19,7 +19,7 @@ Welcome to the pyramid wiki!
  * [[Pyramid/Pylons Project Sprint Wrap-Up|Pyramid-and-Pylons-Project-Summer-Sprint-2013-Wrap-Up]]
 
 ### Pre-RuPy Budapest October 2013 Sprint:
- * [[Information about and coordination of the sprint in Budapest August 2013|Pre-RuPy Conference Python sprint in Budapest October 2013]]
+ * [[Information about and coordination of the sprint in Budapest August 2013|Pre-RuPy-Conference-Python-Sprint-in-Budapest,-Hungary,-October-2013]]
 
  
 
