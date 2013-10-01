@@ -4,6 +4,7 @@
   and sprint information.
 * Questions? [chrism@plope.com](mailto:chrism@plope.com) will help you!
 * Want to attend? Register via [the site](http://www.python.ie/pycon/2013/#sprints_tickets)!
+* What to bring: a laptop, your brain, some self-motivation.
 
 ## Sprint Topics
 
