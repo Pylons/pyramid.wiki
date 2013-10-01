@@ -1,4 +1,3 @@
-* Oct 8th-10th 2013 (the conference starts on the 11th)
 * 14th-15th October 2013 (the conference starts on the 12th; it's afterwards)
 * Location: College of Computer Training, Dublin, Ireland
 * See [the Python IE Pycon 2013 site](http://www.python.ie/pycon/2013/#sprints_tickets) for conference
