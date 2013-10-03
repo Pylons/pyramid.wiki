@@ -1,5 +1,5 @@
 * Oct 8th-10th 2013 (the conference starts on the 11th)
-* Location: TBD
+* Location: http://lanyrd.com/2013/pre-rupy-python-sprint-in-budapest/#venues
 * See [the RuPy conference site](http://13.rupy.eu/) for conference information.
 * Questions? [chrism@plope.com](mailto:chrism@plope.com) will help you!
 * Remote?  Join the #rupy channel on irc.freenode.net.
