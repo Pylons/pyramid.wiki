@@ -2,6 +2,25 @@
 
 * Pluggable Data Store
 * Social Auth (Velruse)
+* Signed Cookies
+
+## Models
+
+* Activation
+* User
+* Group (or Account?)
+* External Identity (Facebook, Twitter, etc)
+
+## Views
+
+* CRUD Activation
+* CRUD User
+  * Register
+  * UserProfile
+* Login
+* Logout
+  * Should kick out active session
+* Forgot Password
 
 ## Examples
 
