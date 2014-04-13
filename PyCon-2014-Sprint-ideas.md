@@ -3,20 +3,20 @@
 * [Substance D](https://github.com/Pylons/pyramid/wiki/PyCon-2014-Sprint-ideas#substance-d)
 
 
-# Auth
+## Auth
 
 * Pluggable Data Store
 * Social Auth (Velruse)
 * Signed Cookies
 
-## Models
+### Models
 
 * Activation
 * User
 * Group (or Account?)
 * External Identity (Facebook, Twitter, etc)
 
-## Views
+### Views
 
 * CRUD Activation
 * CRUD User
@@ -27,7 +27,7 @@
   * Should kick out active session
 * Forgot Password
 
-## Examples
+### Examples
 
 * https://github.com/eventray/horus
 * https://github.com/ergo/ziggurat_foundations
@@ -35,7 +35,7 @@
 * https://github.com/peterhudec/authomatic
 * https://github.com/thruflo/pyramid_simpleauth
 
-# async story
+## async story
 
 (ree, ...)
 
@@ -58,9 +58,9 @@ Scaling. Possible solution:
 * separate processes with message queue (...which?)
 
 
-#Substance-D
+##Substance-D
 
-## Multifile upload in the sdi
+### Multifile upload in the sdi
 
 (ree)
 
