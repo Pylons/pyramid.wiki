@@ -31,7 +31,9 @@
 
 * https://github.com/eventray/horus
 * https://github.com/ergo/ziggurat_foundations
-
+* https://github.com/fizyk/pyramid_fullauth
+* https://github.com/peterhudec/authomatic
+* https://github.com/thruflo/pyramid_simpleauth
 
 # async story
 
@@ -71,4 +73,3 @@ No iframe support needed.
 
 
 Examine the possibility to go straight to Tulip.
-
