@@ -1,6 +1,6 @@
-[Auth](https://github.com/Pylons/pyramid/wiki/PyCon-2014-Sprint-ideas#auth)
-[Async Story](https://github.com/Pylons/pyramid/wiki/PyCon-2014-Sprint-ideas#async-story)
-[Substance D](https://github.com/Pylons/pyramid/wiki/PyCon-2014-Sprint-ideas#substance-d)
+* [Auth](https://github.com/Pylons/pyramid/wiki/PyCon-2014-Sprint-ideas#auth)
+* [Async Story](https://github.com/Pylons/pyramid/wiki/PyCon-2014-Sprint-ideas#async-story)
+* [Substance D](https://github.com/Pylons/pyramid/wiki/PyCon-2014-Sprint-ideas#substance-d)
 
 
 # Auth
