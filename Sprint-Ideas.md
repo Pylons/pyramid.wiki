@@ -33,3 +33,4 @@
 - Come up with formalized (think "math-formalized", not "IEEE-formalized") description of how Pyramid view lookup works so we can figure out how to speed it up
 - Figure out how to speed up route matching
 - Tools for configuring and managing pyramid apps w/ zookeeper
+- Allow debug toolbar to work with REST-only servers that never serve HTML pages
