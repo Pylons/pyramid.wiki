@@ -14,6 +14,9 @@ Welcome to the pyramid wiki!
 
 ## Sprint Organization
 
+### PyCon 2014 Sprint:
+[Sprint Ideas](https://github.com/Pylons/pyramid/wiki/PyCon-2014-Sprint-ideas)
+
 ### Pyramid/Pylons Project Summer 2013 Sprint:
  * [[Information about and coordination of the sprint in Halle (DE) August 2013|Pyramid Summer Sprint in Halle (DE) August 2013]]
  * [[Pyramid/Pylons Project Sprint Wrap-Up|Pyramid-and-Pylons-Project-Summer-Sprint-2013-Wrap-Up]]
