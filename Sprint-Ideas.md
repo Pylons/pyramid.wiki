@@ -2,7 +2,6 @@
 
 ## "All Hands" Tasks (good for beginners)
 
-- port Lingua to run also on Python 3: https://github.com/wichert/lingua (2013-03-18: probably too tricky right now, since Babel itself is not py3-compatible yet, see https://github.com/wichert/lingua/issues/17)
 - Create a site which showcases existing Pyramid/Pylons-powered websites.
 - Change licenses for all Pylons projects to 2-clause BSD or MIT equivalent (from RPL)
 - edit and reorganize cookbook at https://github.com/Pylons/pyramid_cookbook
