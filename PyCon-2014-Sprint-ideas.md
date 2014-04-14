@@ -75,3 +75,7 @@ No iframe support needed.
 
 
 Examine the possibility to go straight to Tulip.
+
+### Make sdidemo run on PY3.3+
+
+### Squash bugs, get release closer
