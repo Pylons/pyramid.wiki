@@ -13,6 +13,7 @@
 
 * Activation
 * User
+  * UserEmail
 * Group (or Account?)
 * External Identity (Facebook, Twitter, etc)
 
