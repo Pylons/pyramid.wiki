@@ -27,6 +27,7 @@
 * Logout
   * Should kick out active session
 * Forgot Password
+* Invite Users
 
 ### Examples
 
