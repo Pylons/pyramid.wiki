@@ -18,11 +18,6 @@
 
 ## Focused tasks (require specific knowledge or context)
 
-- Lingua refactoring:
-  - Split po-xls tools to a separate package
-  - Add new framework to extract messages, replacing the Babel dependency. This should support multiple
-    i18n domains in files.
-  - Update output to match GNU gettext exactly
 - General bugfixing of all Pylons Project packages: https://github.com/organizations/Pylons/dashboard/issues/repos?direction=desc&sort=created&state=open
 - X-platform (Win/UNIX/py2/py3/pypy) session storage
 - Make it easier to debug i18n problems
