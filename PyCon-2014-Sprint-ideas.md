@@ -39,7 +39,7 @@
 
 ## async story
 
-(ree)
+(@reebalazs / ree)
 
 This is by the way not Pyramid related. Same story in Django.
 
@@ -73,7 +73,7 @@ On the long term, using Tulip is a strong possibility. However the usage of Tuli
 
 ### Multifile upload in the sdi
 
-(ree)
+(@reebalazs / ree)
 
 Using jquery.fileupload. Multiple file selection or dnd. Individual file progress bars. Display thumb of images before and during upload.
 
