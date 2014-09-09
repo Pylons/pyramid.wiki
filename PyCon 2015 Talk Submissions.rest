@@ -2,7 +2,7 @@
 Pyramid Talk Submissions
 ########################
 
-This page is a collection
+This page is a collection of links to the possible pycon submissions. Add your link here so you can get feedback on your abstract (gist suggested)
 
 crooksey talk
 =============
