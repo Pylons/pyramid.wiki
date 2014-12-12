@@ -35,3 +35,12 @@ http://www.discnw.org/
 ![DiscNW](http://www.discnw.org/images/discnwlogo-copper-200.png)
 
 Pyramid powers the web site we use to organize youth and adult Ultimate (“Frisbee”) leagues and events around the greater Seattle area.
+
+# ZOPYX
+
+http://www.zopyx.com
+
+![ZOPYX](https://www.zopyx.com/assets/img/zopyx-logo.png)
+
+Python, Plone and Pyramid consulting. We built several smaller and bigger sites with Pyramid
+in case where the Plone CMS was just the wrong choice.
