@@ -16,8 +16,7 @@ How we use Pyramid
 
 <img alt="Hypothesis" width="284px" height="284px" src="https://hypothes.is/assets/images/logo.png">
 
-https://hypothes.is/
-https://github.com/hypothesis
+https://hypothes.is/ and https://github.com/hypothesis
 
 Hypothesis uses Pyramid to power its Web annotation platform. Pyramid is used for all the Web glue: hosting and serving the browser application, hypermedia APIs, and user identity and sign-on integrations.
 
