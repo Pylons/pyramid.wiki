@@ -27,3 +27,11 @@ http://www.trypyramid.com/
 ![Pyramid](http://trypyramid.com/static/images/pyramid_logo_on_transparent_background_222x213.png)
 
 We use Pyramid for a simple website to serve as an entry point to all things Pyramid.
+
+# DiscNW
+
+http://www.discnw.org/
+
+![DiscNW](http://www.discnw.org/images/discnwlogo-copper-200.png)
+
+Pyramid powers the web site we use to organize youth and adult Ultimate (“Frisbee”) leagues and events around the greater Seattle area.
