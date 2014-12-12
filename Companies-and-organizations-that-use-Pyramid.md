@@ -44,3 +44,11 @@ http://www.zopyx.com
 
 Python, Plone and Pyramid consulting. We built several smaller and bigger sites with Pyramid
 in case where the Plone CMS was just the wrong choice.
+
+# Majerti
+
+https://www.majerti.fr
+
+![MAJERTI](https://www.majerti.fr/media/cms_page_media/2/logo_10.png)
+
+Majerti provides services in infrastructure management and software development. We use Pyramid for all our web related projects (like [Autonomie](https://github.com/CroissanceCommune/autonomie), an opensource Pyramid based Erp).
