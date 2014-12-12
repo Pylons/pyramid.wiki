@@ -40,7 +40,7 @@ Pyramid powers the web site we use to organize youth and adult Ultimate (“Fris
 
 http://www.zopyx.com
 
-![ZOPYX](https://www.zopyx.com/assets/img/zopyx-logo.png)
+![ZOPYX](http://www.zopyx.com/assets/img/zopyx-logo.png)
 
 Python, Plone and Pyramid consulting. We built several smaller and bigger sites with Pyramid
 in case where the Plone CMS was just the wrong choice.
