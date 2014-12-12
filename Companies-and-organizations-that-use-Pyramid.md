@@ -1,5 +1,9 @@
 Add your company or organization to the list.
 
+You can also request to add your listing to the home page of the Pylons Project under [Who's using Pylons Project software](http://www.pylonsproject.org/) by submitting a pull request for https://github.com/Pylons/pylonshq/blob/master/pylonshq/templates/home/home.mako.
+
+Listings may appear on [notaliens.com](https://github.com/Pylons/pyramid/wiki/notaliens.com) when that project is deployed.
+
 # Company or Organization Name
 
 URL
