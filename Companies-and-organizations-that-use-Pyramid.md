@@ -51,4 +51,4 @@ https://www.majerti.fr
 
 ![MAJERTI](https://www.majerti.fr/media/cms_page_media/2/logo_10.png)
 
-Majerti provides services in infrastructure management and software development. We use Pyramid for all our web related projects (like [Autonomie](https://github.com/CroissanceCommune/autonomie), an opensource Pyramid based Erp).
+Majerti provides services in infrastructure management and software development. Pyramid helps us develop successfull software -for instance [Autonomie](https://github.com/CroissanceCommune/autonomie), an enterprise planning solution with hundreds of end users and counting.
