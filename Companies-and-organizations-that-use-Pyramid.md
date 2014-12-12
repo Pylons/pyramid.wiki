@@ -14,7 +14,7 @@ How we use Pyramid
 
 # Hypothesis
 
-![Hypothesis](https://hypothes.is/assets/images/logo.png =250x250)
+<img alt="Hypothesis" width="284px" height="284px" src="https://hypothes.is/assets/images/logo.png">
 
 https://hypothes.is/
 https://github.com/hypothesis
