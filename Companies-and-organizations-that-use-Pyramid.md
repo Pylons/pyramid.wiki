@@ -52,3 +52,11 @@ https://www.majerti.fr
 ![MAJERTI](https://www.majerti.fr/media/cms_page_media/2/logo_10.png)
 
 Majerti provides services in infrastructure management and software development. Pyramid helps us develop successfull software -for instance [Autonomie](https://github.com/CroissanceCommune/autonomie), an enterprise planning solution with hundreds of end users and counting.
+
+# ITCase
+
+![ITCase](http://www.itcase.pro/img/logo.png)
+
+http://itcase.pro and https://github.com/ITCase
+
+Pyramid helps us in the creation and rapid prototyping of complex automation systems. We use it to automate business processes and data collection and analysis in areas such as: medicine, public transport, commercial transport, hotel industry, tourism and other
