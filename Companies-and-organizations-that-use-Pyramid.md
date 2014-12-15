@@ -68,4 +68,4 @@ Pyramid helps us in the creation and rapid prototyping of complex automation sys
 
 http://kleinundpartner.at/
 
-We are building services upon Python since 2002 and are using Pyramid for non-ECMS tasks from its beginnings. We do consulting, coaching and requirements engineering. Our implementations focus on integration with other webservices and integrated environments. We believe in open source software and thriving communities.
+We are building services upon Python since 2002 and are using Pyramid for non-ECMS tasks from its beginnings. We do consulting, coaching, requirements engineering and coding. Our implementations focus on integration with other webservices and integrated environments. We believe in open source software and thriving communities.
