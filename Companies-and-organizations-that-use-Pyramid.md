@@ -60,3 +60,12 @@ Majerti provides services in infrastructure management and software development.
 http://itcase.pro and https://github.com/ITCase
 
 Pyramid helps us in the creation and rapid prototyping of complex automation systems. We use it to automate business processes and data collection and analysis in areas such as: medicine, public transport, commercial transport, hotel industry, tourism and other
+
+
+# Klein & Partner KG
+
+![Klein & Partner KG](http://kleinundpartner.at/++theme++kup.kupsite/logos/kup-logostandard.svg)
+
+http://kleinundpartner.at/
+
+We are building services upon Python since 2002 and are using Pyramid for non-ECMS tasks from its beginnings. We do consulting, coaching and requirements engineering. Our implementations focus on integration with other webservices and integrated environments. We believe in open source software and thriving communities.
