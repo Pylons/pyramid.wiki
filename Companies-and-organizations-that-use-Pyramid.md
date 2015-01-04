@@ -12,7 +12,7 @@ Logo
 
 How we use Pyramid
 
-# Try Pyramid
+# EXAMPLE: Try Pyramid
 
 http://www.trypyramid.com/
 
