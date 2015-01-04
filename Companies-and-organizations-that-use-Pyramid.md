@@ -1,4 +1,4 @@
-Add your company or organization to the list.
+Add your company or organization to the end of the list.
 
 You can also request to add your listing to the home page of the Pylons Project under [Who's using Pylons Project software](http://www.pylonsproject.org/) by submitting a pull request for https://github.com/Pylons/pylonshq/blob/master/pylonshq/templates/home/home.mako.
 
