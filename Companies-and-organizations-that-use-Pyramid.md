@@ -12,14 +12,6 @@ Logo
 
 How we use Pyramid
 
-# Hypothesis
-
-<img alt="Hypothesis" width="284px" height="284px" src="https://hypothes.is/assets/images/logo.png">
-
-https://hypothes.is/ and https://github.com/hypothesis
-
-Hypothesis uses Pyramid to power its Web annotation platform. Pyramid is used for all the Web glue: hosting and serving the browser application, hypermedia APIs, and user identity and sign-on integrations.
-
 # Try Pyramid
 
 http://www.trypyramid.com/
@@ -27,6 +19,14 @@ http://www.trypyramid.com/
 ![Pyramid](http://trypyramid.com/static/images/pyramid_logo_on_transparent_background_222x213.png)
 
 We use Pyramid for a simple website to serve as an entry point to all things Pyramid.
+
+# Hypothesis
+
+<img alt="Hypothesis" width="284px" height="284px" src="https://hypothes.is/assets/images/logo.png">
+
+https://hypothes.is/ and https://github.com/hypothesis
+
+Hypothesis uses Pyramid to power its Web annotation platform. Pyramid is used for all the Web glue: hosting and serving the browser application, hypermedia APIs, and user identity and sign-on integrations.
 
 # DiscNW
 
