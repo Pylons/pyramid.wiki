@@ -11,6 +11,7 @@ Project logo
 * Description: a short description of 100 words or fewer of how Pyramid is used in the project.
 * Repository: URL of public project repository, if free and open source software (FOSS)
 * Documentation: URL of documentation, if available
+
 * Demonstration: URL of project demonstration, if available
 
 # EXAMPLE: Try Pyramid
@@ -21,3 +22,11 @@ Project logo
 * Repository: https://github.com/Pylons/trypyramid
 * Documentation: n/a
 * Demonstration: http://www.trypyramid.com/
+
+# Autonomie
+![Autonomie](http://autonomie.coop/contact/logo_autonomie/image/span2)
+
+* Description : Autonomie is an opensource pyramid-based ERP financed by the collaboration of multiple french worker cooperatives called CAE.
+* Repository: https://github.com/CroissanceCommune/autonomie
+* Documentation: n/a
+* Demonstration: http://autonomie.coop/demonstration/
