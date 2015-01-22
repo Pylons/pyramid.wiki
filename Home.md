@@ -2,6 +2,8 @@ Welcome to the pyramid wiki!
 
 # [[Companies and organizations that use Pyramid]]
 
+# [[Projects that use Pyramid]]
+
 # Collaborative projects
 
 [[Google Summer of Code 2013]]
