@@ -18,7 +18,7 @@ Similar sites:
 
 Jobs
 ===========
-Ann app used to manage available jobs for Pyramid developers
+An app used to manage available jobs for Pyramid developers
 
 Similar sites:
 
