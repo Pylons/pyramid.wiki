@@ -1,5 +1,9 @@
 NotAliens.com community site
 
+Code repository
+===============
+https://github.com/sontek/notaliens.com
+
 People
 ===========
 An app used to manage Pyramid developer profiles and if they are looking for work.
