@@ -6,6 +6,8 @@ Welcome to the pyramid wiki!
 
 # Collaborative projects
 
+[Google Summer of Code 2017](https://github.com/Pylons/pyramid/wiki/GSoC-2017)
+
 [[Google Summer of Code 2013]]
 
 # Documentation
