@@ -18,8 +18,6 @@ Welcome to the pyramid wiki!
 
 [[Readthedocs support]]: Pylons Project documentation is now published on [ReadTheDocs](http://readthedocs.org/)
 
-Top Python and Pyramid courses you can find [here](https://skillcombo.com/topic/python/).
-
 # Sprint Organization
 
 ## PyCon 2014 Sprint:
