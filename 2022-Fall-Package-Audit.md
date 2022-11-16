@@ -12,7 +12,7 @@ See https://github.com/Pylons/pyramid/issues/3712 for discussion
 | [pyramid_tm](https://github.com/Pylons/pyramid_tm) | [GitHub Workflows](https://github.com/Pylons/pyramid_tm/blob/master/.github/workflows/ci-tests.yml) | [#84](https://github.com/Pylons/pyramid_tm/pull/84) Submitted | 3.7-3.10 | TBD |
 | [pyramid-cookiecutter-starter](https://github.com/Pylons/pyramid-cookiecutter-starter) | [GitHub Workflows](https://github.com/Pylons/pyramid-cookiecutter-starter/blob/latest/.github/workflows/ci-tests.yml) | [#117](https://github.com/Pylons/pyramid-cookiecutter-starter/pull/117) Submitted | 3.6-3.9 | TBD |
 | [deform](https://github.com/Pylons/deform) | [GitHub Workflows](https://github.com/Pylons/deform/blob/main/.github/workflows/ci-tests.yml) | main branch already "main" | 3.6-3.9 | NA |
-| [hupper](https://github.com/Pylons/hupper) | [GitHub Workflows](https://github.com/Pylons/hupper/tree/master/.github/workflows) | TODO | 2.7; 3.5-3.9 | Multiple test files by OS |
+| [hupper](https://github.com/Pylons/hupper) | [GitHub Workflows](https://github.com/Pylons/hupper/tree/master/.github/workflows) | [#77](https://github.com/Pylons/hupper/pull/77) | 2.7; 3.5-3.9 | Multiple test files by OS |
 | [pyramid_exclog](https://github.com/Pylons/pyramid_exclog) | [GitHub Workflows](https://github.com/Pylons/pyramid_exclog/blob/master/.github/workflows/ci-tests.yml) | TODO | 3.7-3.10 | NA |
 | [pyramid_jinja2](https://github.com/Pylons/pyramid_jinja2) | [GitHub Workflows](https://github.com/Pylons/pyramid_jinja2/blob/master/.github/workflows/ci-tests.yml) | TODO | 3.7-3.10 | NA |
 | [pyramid_retry](https://github.com/Pylons/pyramid_retry) | [Travis](https://github.com/Pylons/pyramid_retry/blob/master/.travis.yml) | TODO | 2.7; 3.4-3.9 | NA |
