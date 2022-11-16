@@ -17,5 +17,5 @@ See https://github.com/Pylons/pyramid/issues/3712 for discussion
 | [pyramid_jinja2](https://github.com/Pylons/pyramid_jinja2) | [GitHub Workflows](https://github.com/Pylons/pyramid_jinja2/blob/master/.github/workflows/ci-tests.yml) | [#166](https://github.com/Pylons/pyramid_jinja2/pull/166) Submitted | 3.7-3.10 | NA |
 | [pyramid_retry](https://github.com/Pylons/pyramid_retry) | [Travis](https://github.com/Pylons/pyramid_retry/blob/master/.travis.yml) | [#23](https://github.com/Pylons/pyramid_retry/pull/23) Submitted | 2.7; 3.4-3.9 | NA |
 | [waitress](https://github.com/Pylons/waitress) | [GitHub Workflows](https://github.com/Pylons/waitress/blob/master/.github/workflows/ci-tests.yml) | [#390](https://github.com/Pylons/waitress/pull/390) Submitted | 3.7-3.10 | NA |
-| [webob](https://github.com/Pylons/webob) | [GitHub Workflows](https://github.com/Pylons/webob/blob/master/.github/workflows/ci-tests.yml) | TODO | 3.7-3.10 | NA |
+| [webob](https://github.com/Pylons/webob) | [GitHub Workflows](https://github.com/Pylons/webob/blob/master/.github/workflows/ci-tests.yml) | [#441](https://github.com/Pylons/webob/pull/441) Submitted | 3.7-3.10 | NA |
 | [webtest](https://github.com/Pylons/webtest) | [GitHub Workflows](https://github.com/Pylons/webtest/blob/master/.github/workflows/ci-tests.yml) | TODO| 3.7-3.10 | NA |
