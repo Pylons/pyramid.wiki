@@ -15,7 +15,7 @@ See https://github.com/Pylons/pyramid/issues/3712 for discussion
 | [hupper](https://github.com/Pylons/hupper) | [GitHub Workflows](https://github.com/Pylons/hupper/tree/master/.github/workflows) | [#77](https://github.com/Pylons/hupper/pull/77) Submitted | 2.7; 3.5-3.9 | Multiple test files by OS |
 | [pyramid_exclog](https://github.com/Pylons/pyramid_exclog) | [GitHub Workflows](https://github.com/Pylons/pyramid_exclog/blob/master/.github/workflows/ci-tests.yml) | [#43](https://github.com/Pylons/pyramid_exclog/pull/43) Submitted | 3.7-3.10 | NA |
 | [pyramid_jinja2](https://github.com/Pylons/pyramid_jinja2) | [GitHub Workflows](https://github.com/Pylons/pyramid_jinja2/blob/master/.github/workflows/ci-tests.yml) | [#166](https://github.com/Pylons/pyramid_jinja2/pull/166) Submitted | 3.7-3.10 | NA |
-| [pyramid_retry](https://github.com/Pylons/pyramid_retry) | [Travis](https://github.com/Pylons/pyramid_retry/blob/master/.travis.yml) | TODO | 2.7; 3.4-3.9 | NA |
+| [pyramid_retry](https://github.com/Pylons/pyramid_retry) | [Travis](https://github.com/Pylons/pyramid_retry/blob/master/.travis.yml) | [#23](https://github.com/Pylons/pyramid_retry/pull/23) Submitted | 2.7; 3.4-3.9 | NA |
 | [waitress](https://github.com/Pylons/waitress) | [GitHub Workflows](https://github.com/Pylons/waitress/blob/master/.github/workflows/ci-tests.yml) | TODO | 3.7-3.10 | NA |
 | [webob](https://github.com/Pylons/webob) | [GitHub Workflows](https://github.com/Pylons/webob/blob/master/.github/workflows/ci-tests.yml) | TODO | 3.7-3.10 | NA |
 | [webtest](https://github.com/Pylons/webtest) | [GitHub Workflows](https://github.com/Pylons/webtest/blob/master/.github/workflows/ci-tests.yml) | TODO| 3.7-3.10 | NA |
